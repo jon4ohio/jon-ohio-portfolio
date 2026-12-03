@@ -4,6 +4,7 @@ import Hero from "@/components/Hero";
 import { availabilityLine, siteDescription, siteTitle } from "@/lib/sitePositioning";
 import WorkListRow from "@/components/WorkListRow";
 import { projects, getProjectHref } from "@/lib/projects";
+import { getHighlights, resultGroups } from "@/lib/caseStudyHighlights";
 import { getContactMailtoHref } from "@/lib/contact";
 
 export const metadata: Metadata = {
@@ -22,17 +23,13 @@ export const metadata: Metadata = {
 const selectedWork = [
   {
     slug: "seamkit",
-    displayTitle: "SeamKit",
+    displayTitle: "Seamkit",
     company: "SeamlessHR",
     type: "Enterprise Design System",
     lead: "Helping product teams build more consistently.",
     description:
-      "Created a shared design system that standardized decisions before components, governing 12+ product teams across the organization.",
-    metrics: [
-      { value: "12+", label: "teams onboarded" },
-      { value: "2.49M", label: "token insertions" },
-      { value: "88.9", label: "adoption score" },
-    ],
+      "Created a shared design system that standardized decisions before components, governing 12 product teams across the organization.",
+    metrics: getHighlights("seamkit"),
   },
   {
     slug: "seamless-hiring",
@@ -42,11 +39,7 @@ const selectedWork = [
     lead: "Helping enterprise hiring teams work with less friction.",
     description:
       "Improved the highest-friction workflows through incremental modernization instead of a full redesign.",
-    metrics: [
-      { value: "75%", label: "higher satisfaction (27→74 NPS)" },
-      { value: "↓50%", label: "fewer support requests" },
-      { value: "↓24%", label: "fewer application drop-offs" },
-    ],
+    metrics: getHighlights("seamless-hiring"),
   },
   {
     slug: "fetsproza",
@@ -56,11 +49,7 @@ const selectedWork = [
     lead: "Helping operations manage payments as one connected platform.",
     description:
       "Designed the shared operating layer instead of replacing existing systems, retiring an external vendor.",
-    metrics: [
-      { value: "$1M+", label: "annual savings" },
-      { value: "2×", label: "transaction capacity" },
-      { value: "", label: "external vendor retired" },
-    ],
+    metrics: getHighlights("fetsproza"),
   },
   {
     slug: "ibedc",
@@ -70,7 +59,7 @@ const selectedWork = [
     lead: "Helping a utility provider close the gap between billing and reality.",
     description:
       "Designed consumer and field payment tools for one of Nigeria's largest electricity distributors, unifying billing across channels.",
-    metrics: [{ value: "↓80%", label: "fraud reduction" }],
+    metrics: getHighlights("ibedc"),
   },
 ] as const;
 
@@ -95,13 +84,6 @@ const howIWork = [
     title: "Scale",
     body: "Help teams build consistently through shared systems.",
   },
-] as const;
-
-const resultGroups = [
-  { category: "Business", value: "$1M+", label: "annual savings" },
-  { category: "Customer", value: "75%", label: "higher satisfaction" },
-  { category: "Organization", value: "12+", label: "teams aligned" },
-  { category: "Recognition", value: "↓80%", label: "fraud reduction" },
 ] as const;
 
 const writingThemes = [
@@ -186,6 +168,7 @@ export default function Home() {
               periodOrType="AI Scheduling Platform · Flagship"
               lead="Co-led a new product from concept to market launch."
               description="Founding team member. Product design co-led alongside the team, preparing a validated AI beta for everyday use. Strong day-one reception."
+              metrics={getHighlights("rivva")}
               project={rivva}
               variant="home"
             />

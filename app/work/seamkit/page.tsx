@@ -17,7 +17,7 @@ import { getProject, getCaseStudyNeighbors } from "@/lib/projects";
 export const metadata: Metadata = {
   title: "Seamkit",
   description:
-    "How SeamKit became the operating foundation that let a growing enterprise product suite scale design and engineering decisions across products, platforms, and releases — without fragmenting.",
+    "How Seamkit became the operating foundation that let a growing enterprise product suite scale design and engineering decisions across products, platforms, and releases without fragmenting.",
   alternates: { canonical: "/work/seamkit" },
 };
 
@@ -25,9 +25,10 @@ const chapters: Chapter[] = [
   { id: "brief", label: "01 Brief" },
   { id: "validation", label: "02 Evidence" },
   { id: "tensions", label: "03 Tensions" },
-  { id: "evidence", label: "04 Evidence in Practice" },
+  { id: "evidence", label: "04 The System" },
   { id: "outcomes", label: "05 Outcomes" },
-  { id: "reflection", label: "06 Reflection" },
+  { id: "brand-layer", label: "06 Brand Layer (2026)" },
+  { id: "reflection", label: "07 Reflection" },
 ];
 
 const layers: Phase[] = [
@@ -70,23 +71,25 @@ const outcomeTiers: OutcomeTier[] = [
   {
     category: "System Health",
     items: [
-      "2.49M  — Token insertions (2025)",
-      "443K   — Component insertions",
-      "88.9   — Adoption score (sustained usage, not bursts)",
-      "91.1   — Trust score (system trust across teams)",
-      "57     — NPS (no detractors)",
-      "80%    — Designers and engineers report daily reliance",
-      "12     — Product teams aligned on a shared baseline",
+      "2.49M  Token insertions (2025)",
+      "443K   Component insertions",
+      "88.9   Adoption score (sustained usage, not bursts)",
+      "91.1   Trust score across teams",
+      "57     NPS, no detractors",
+      "80%    Designers and engineers report daily reliance",
+      "12     Product teams on a shared baseline",
     ],
   },
 ];
 
 const validationFindings = [
   "The audit revealed 30+ duplicate core components (buttons, inputs) across fragmented libraries.",
-  "Sprint metrics exposed an average 14-day feature hand-off — with 7 days allocated solely to UI fixes.",
+  "Sprint metrics showed an average 14-day feature hand-off, 7 days of it spent on UI fixes.",
   "Engineering feedback showed 62% citing style churn as the primary delivery blocker.",
-  "Brand review confirmed the new visual identity absent on 70% of live screens.",
+  "Brand review found the new visual identity missing from 70% of live screens.",
 ];
+
+const prose = { margin: 0, fontSize: 15, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 } as const;
 
 function Micro({ children }: { children: React.ReactNode }) {
   return (
@@ -177,7 +180,7 @@ export default function SeamkitFlagshipCaseStudy() {
         subtitle={project.subtitle}
         thesisLead="Designing the operating foundation that allowed a growing enterprise product suite to scale without fragmenting design and engineering decisions."
         thesis="As SeamlessHR's product suite expanded, locally managed design and engineering libraries turned every change into a coordination problem. Teams needed a shared operating foundation that could scale design decisions consistently across products, platforms, and releases."
-        abstract="As Design Systems Lead, I led the creation of SeamKit—establishing a common operating foundation that enabled product teams to build, evolve, and scale together."
+        abstract="As Design Systems Lead, I led the creation of Seamkit: a common operating foundation that lets product teams build, evolve, and scale together."
         impact={[
           { value: "12", label: "Teams aligned" },
           { value: "2.49M", label: "Token insertions" },
@@ -202,12 +205,12 @@ export default function SeamkitFlagshipCaseStudy() {
             figure={1}
             label="Research workshop"
             embedSrc="https://embed.figma.com/board/BY9DCmOCYTrV1GoQVY6O5V/Design-Jam---DS-Components?node-id=0-1&embed-host=share"
-            embedTitle="Design Jam — DS Components collaborative UI audit on FigJam"
+            embedTitle="Design Jam: collaborative UI audit of DS components on FigJam"
             embedChrome="figjam"
             fallbackImageSrc="/assets/work/seamkit/block-research-figjam.png"
             fallbackImageAlt="Collaborative workshop UI audit session on FigJam"
             embedBoardHref="https://www.figma.com/board/BY9DCmOCYTrV1GoQVY6O5V/Design-Jam---DS-Components"
-            caption="Collaborative UI audit workshop on FigJam — pan and zoom to explore the session."
+            caption="Collaborative UI audit workshop on FigJam. Pan and zoom to explore the session."
             hideDecisionNotes
           />
         </div>
@@ -219,7 +222,7 @@ export default function SeamkitFlagshipCaseStudy() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/assets/work/seamkit/block-consolidation-visual.png"
-          alt="Fragmented design and Vue libraries consolidating into a unified governed stack — tokens, components, governance, teams, and analytics"
+          alt="Fragmented design and Vue libraries consolidating into one governed stack of tokens, components, governance, teams, and analytics"
           style={{ width: "100%", height: "auto", display: "block", borderRadius: 24 }}
         />
         <p style={{ marginTop: 12, fontSize: 15, color: "var(--fg-muted)", lineHeight: 1.7, maxWidth: 720 }}>
@@ -233,7 +236,7 @@ export default function SeamkitFlagshipCaseStudy() {
         </p>
 
         <p style={{ marginTop: 18, fontSize: 15, color: "var(--fg-body)", lineHeight: 1.7, maxWidth: 640 }}>
-          The problem wasn&apos;t component shortage — design decisions had no structure that could travel across teams.
+          The problem wasn&apos;t a shortage of components. Design decisions had no structure that could travel across teams.
         </p>
 
         <TensionCards
@@ -243,7 +246,7 @@ export default function SeamkitFlagshipCaseStudy() {
               number: "01",
               title: "Fragmentation became delivery drag",
               body:
-                "Duplicate patterns and local naming conventions turned platform-wide changes into a scheduling problem. Consistency required repeated cross-team effort — not system logic.",
+                "Duplicate patterns and local naming conventions turned every platform-wide change into a scheduling problem. Consistency depended on repeated cross-team effort instead of system logic.",
             },
             {
               number: "02",
@@ -255,7 +258,7 @@ export default function SeamkitFlagshipCaseStudy() {
               number: "03",
               title: "Adoption is an influence model",
               body:
-                "Teams will not adopt what they did not help shape. Contribution had to be designed as a path to influence — not enforced from the top.",
+                "Teams will not adopt what they did not help shape, so contribution had to work as a path to influence rather than a mandate from the top.",
             },
           ]}
         />
@@ -268,25 +271,25 @@ export default function SeamkitFlagshipCaseStudy() {
       <div style={{ marginTop: 28, display: "flex", flexDirection: "column", gap: 96 }}>
         <EvidenceModule
           id="layer-1"
-          phase="Layer 01 — Foundations"
+          phase="Layer 01 · Foundations"
           layout="rail"
           challengeLabel="Problem"
-          challenge="The shortcut was shipping components. Token chaos and components-first delivery would have reproduced fragmentation at a different layer — interpretive debt compounds when tokens carry no shared meaning."
+          challenge="The shortcut was shipping components. Components-first delivery on top of unstructured tokens would have reproduced fragmentation one layer up, because interpretive debt compounds when tokens carry no shared meaning."
           interventionLabel="Decision"
-          intervention="Token architecture before components — trading early visible output for a system where brand and compliance updates propagate through one layer."
+          intervention="Token architecture before components: trade early visible output for a system where brand and compliance updates propagate through one layer."
           reasoningLabel="Intervention"
           reasoning="A three-tier token architecture: primitive values → semantic tokens → component tokens, consumed through Figma token sync and engineering integration."
           figure={{
             figure: 2,
             label: "Token hierarchy",
             imageSrc: "/assets/work/seamkit/block-token-hierarchy.png",
-            imageAlt: "Three-tier token hierarchy — Core, Decision, Component",
+            imageAlt: "Three-tier token hierarchy: Core, Decision, Component",
             caption:
               "Three-tier token hierarchy: Core (primitive values) → Decision (Semantic) → Component. 581 primitives · 488 component tokens · 349 colour tokens.",
             decisionNotes: [
               "Token architecture preceded components, trading early visible output for long-term scalability",
               "Semantic tier separated meaning from raw values, reducing exception-driven drift",
-              "The Decision layer is the theming surface. Brand or compliance changes update one layer and propagate across every component that references it — core values stay stable, components stay untouched.",
+              "The Decision layer is the theming surface. Brand or compliance changes update one layer and propagate to every component that references it, while core values and components stay untouched.",
             ],
             decisionLabel: "Decision",
           }}
@@ -294,7 +297,7 @@ export default function SeamkitFlagshipCaseStudy() {
             figure: 3,
             label: "Token Studio",
             imageSrc: "/assets/work/seamkit/block-token-studio.png",
-            imageAlt: "Token Studio variables panel — Seamkit taxonomy",
+            imageAlt: "Token Studio variables panel showing the Seamkit taxonomy",
             caption:
               "Token Studio variables panel: the taxonomy consumed by design and engineering across the platform.",
             hideDecisionNotes: true,
@@ -318,17 +321,12 @@ export default function SeamkitFlagshipCaseStudy() {
               </p>
               <EvidenceImage
                 src="/assets/work/seamkit/brand-system.png"
-                alt="SeamlessHR brand system — typography, colour palette, tone of voice, and messaging states aligned within SeamKit"
+                alt="SeamlessHR brand system: typography, colour palette, tone of voice, and messaging states aligned within Seamkit"
                 title="Encoding brand and communication into the system"
-                description="Brand identity, tone of voice, and messaging patterns encoded into the system — ensuring product and communication stayed consistent by default. These decisions are no longer guidelines. They are enforced through tokens and components."
+                description="Brand identity, tone of voice, and messaging patterns encoded into the system, so product and communication stay consistent by default. These decisions stopped being guidelines and became constraints enforced through tokens and components."
                 borderless
                 imageStyle={{ borderRadius: 22 }}
               />
-              <figcaption style={{ fontSize: 13, color: "var(--fg-subtle)", marginTop: 12, lineHeight: 1.6 }}>
-                Brand identity, tone of voice, and messaging patterns encoded into the system — ensuring product and
-                communication stayed consistent by default. These decisions are no longer guidelines. They are enforced
-                through tokens and components.
-              </figcaption>
             </figure>
           </div>
         </section>
@@ -337,12 +335,12 @@ export default function SeamkitFlagshipCaseStudy() {
 
         <EvidenceModule
           id="layer-2"
-          phase="Layer 02 — Components"
+          phase="Layer 02 · Components"
           layout="rail"
           challengeLabel="Problem"
           challenge="Shared components without stable foundations accumulate edge-case overrides and become the same divergence problem at a different layer."
           interventionLabel="Decision"
-          intervention="Shared primitives on the token taxonomy — teams ship independently while staying visually and structurally consistent."
+          intervention="Shared primitives on the token taxonomy, so teams ship independently and still stay visually and structurally consistent."
           reasoningLabel="Intervention"
           reasoning="Component foundations built on aligned patterns and governed token consumption, not per-team library forks."
           pairFigures
@@ -362,7 +360,7 @@ export default function SeamkitFlagshipCaseStudy() {
             figure: 5,
             label: "Library analytics",
             imageSrc: "/assets/work/seamkit/block-library-analytics.png",
-            imageAlt: "Library analytics — components, usage, and activities",
+            imageAlt: "Library analytics: components, usage, and activity",
             caption: "Library analytics validating production reuse.",
             hideDecisionNotes: true,
           }}
@@ -385,19 +383,19 @@ export default function SeamkitFlagshipCaseStudy() {
 
         <EvidenceModule
           id="layer-3"
-          phase="Layer 03 — Governance"
+          phase="Layer 03 · Governance"
           layout="rail"
           challengeLabel="Problem"
           challenge="A shared library without governance becomes a dumping ground. Trust drops, and teams route around the system the moment it slows delivery."
           interventionLabel="Decision"
-          intervention="Lifecycle stages and review cadences as the operating model — review, approval, ownership, and deprecation are part of governance, not a side process."
+          intervention="Lifecycle stages and review cadences as the operating model, with review, approval, ownership, and deprecation built into governance instead of handled on the side."
           reasoningLabel="Intervention"
           reasoning="A five-stage component lifecycle (proposal → draft → review → stable → deprecated) with clear cadences: Token Council (bi-weekly), Component Review Board (monthly), Pattern Steering Group (quarterly)."
           figure={{
             figure: 7,
             label: "Governance workflow",
             imageSrc: "/assets/work/seamkit/block-governance.png",
-            imageAlt: "Seamkit governance workflow — lifecycle and contribution model",
+            imageAlt: "Seamkit governance workflow: lifecycle and contribution model",
             caption:
               "Governance workflow: identify need → proposal → community review → draft → stable release. Cadences: Token Council · Component Review Board · Pattern Steering Group.",
             decisionNotes: [
@@ -412,15 +410,15 @@ export default function SeamkitFlagshipCaseStudy() {
 
         <EvidenceModule
           id="layer-4"
-          phase="Layer 04 — Adoption & system health"
+          phase="Layer 04 · Adoption and system health"
           layout="rail"
           challengeLabel="Problem"
           challenge="Adoption is not a rollout event; it's sustained reliance. The system needed instrumentation that could detect drift and trust loss before it became fragmentation again."
           interventionLabel="Decision"
-          intervention="Instrumentation plus an influence model — co-creation before mandates, with detach rate as a leading trust signal."
+          intervention="Instrumentation plus an influence model: co-creation before mandates, with detach rate as a leading trust signal."
           reasoningLabel="Intervention"
-          reasoning="Health tracked through Figma analytics (insertions, usage frequency, detach behavior) and sentiment signals — reinforcing adoption through co-creation and service-level responsiveness."
-          pullQuote="Healthy systems aren't measured by migration—they're measured by continued voluntary use."
+          reasoning="Health tracked through Figma analytics (insertions, usage frequency, detach behaviour) and sentiment surveys, with adoption reinforced through co-creation and fast responses to team requests."
+          pullQuote="A healthy system is measured by continued voluntary use, not by migration."
           figure={{
             figure: 8,
             label: "Adoption analytics",
@@ -428,8 +426,8 @@ export default function SeamkitFlagshipCaseStudy() {
             imageAlt: "Seamkit adoption analytics compared to SHR Product v2",
             caption: "Seamkit adoption in comparison to the most active fragmented library (SHR Product v2).",
             decisionNotes: [
-              "Adoption was designed as an influence model — audits + working sessions before governance hardening",
-              "Detach rate became a leading indicator of system trust — signalling when teams were routing around the system rather than through it.",
+              "Adoption was designed as an influence model: audits and working sessions came before governance hardened",
+              "Detach rate became a leading indicator of trust, signalling when teams were routing around the system rather than through it.",
             ],
             decisionLabel: "Decision",
           }}
@@ -437,9 +435,9 @@ export default function SeamkitFlagshipCaseStudy() {
             figure: 9,
             label: "System health survey",
             imageSrc: "/assets/work/seamkit/block-system-health-survey.png",
-            imageAlt: "SeamKit system health survey — NPS 57, improvement priorities, team feedback",
+            imageAlt: "Seamkit system health survey: NPS 57, improvement priorities, team feedback",
             caption:
-              "System health survey validating sustained reliance — NPS 57 with no detractors; improvement requests point to scale (variants, alignment), not abandonment.",
+              "System health survey: NPS 57 with no detractors. Improvement requests point to scale (variants, alignment), not abandonment.",
             hideDecisionNotes: true,
           }}
         />
@@ -463,6 +461,49 @@ export default function SeamkitFlagshipCaseStudy() {
         </div>
       </RailSection>
 
+      <RailSection id="brand-layer" eyebrow="06 2026" title="One system, seventeen brands">
+        <p style={{ ...prose, color: "var(--fg-muted)" }}>
+          Enterprise clients wanted SeamlessHR in their own colours. By 2026, 17 client brands ran on a customisation
+          layer above Seamkit&apos;s semantic tier. That layer became the real test of the token architecture.
+        </p>
+
+        <DecisionBlocks
+          label="What the audit found"
+          items={[
+            "Brand colour was bleeding into the page background, a surface that should never carry brand.",
+            "25 info-role tokens resolved to the client's brand colour instead of informational blue. For a client with a red brand, an informational message would read as an error.",
+            "Neither bug was visible in any single theme. They only showed up when the brand layer was audited token by token across clients.",
+          ]}
+        />
+
+        <p style={{ ...prose, marginTop: 24 }}>
+          I corrected both with a verified 26-token diff and wrote an architecture reference that documents how the brand
+          layer binds to the semantic tier, so the next fix doesn&apos;t depend on memory.
+        </p>
+
+        <DecisionBlocks
+          label="Decision"
+          items={[
+            "Onboarding a client brand should take one seed colour, not a designer hand-picking values. @seamkit/brand exposes a single call, createBrand({ client, seed }), that generates an OKLCH ramp from the seed, validates it against WCAG contrast, and steps down a defined fallback ladder when a seed can't meet it.",
+            "A four-screen Figma plugin wizard puts the same pipeline in designers' hands. [CONFIRM: designed vs. shipped, and how many clients have been onboarded through it]",
+          ]}
+        />
+
+        <DecisionBlocks
+          label="What I chose not to build"
+          items={[
+            "A four-package SDK, an Electron app, and a VS Code extension were all proposed. I rejected them for the smallest scope that solves client onboarding.",
+          ]}
+        />
+
+        <p style={{ ...prose, marginTop: 24 }}>
+          Two decisions still gate the next phase: how client seeds map onto the colour scale, and the binding mechanism
+          between brand and semantic tokens. The reasoning behind the architecture is written up in a white paper,{" "}
+          <em>Scaling Design Systems with Layered Token Hierarchy and Dual Naming Model</em>, and the contribution process
+          is now an eleven-section SOP. [CONFIRM: is the white paper public, and should it link here?]
+        </p>
+      </RailSection>
+
       <section
         id="reflection"
         style={{
@@ -474,7 +515,7 @@ export default function SeamkitFlagshipCaseStudy() {
         <div style={{ maxWidth: 1240, margin: "0 auto" }}>
           <div style={{ maxWidth: 680 }}>
             <p style={{ fontSize: 11, textTransform: "uppercase", letterSpacing: "0.08em", color: "var(--fg-subtle)" }}>
-              06 Reflection
+              07 Reflection
             </p>
             <p
               style={{
@@ -486,8 +527,8 @@ export default function SeamkitFlagshipCaseStudy() {
               }}
             >
               Design systems become infrastructure when organizations stop thinking about them as libraries and start
-              relying on them as operating foundations. At that point, growth no longer tests whether the system works —
-              it reveals where it needs to evolve.
+              relying on them as operating foundations. At that point, growth no longer tests whether the system works.
+              It reveals where the system needs to evolve. Seventeen client brands did exactly that.
             </p>
             <p
               style={{

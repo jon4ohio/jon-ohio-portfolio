@@ -107,7 +107,7 @@ const outcomeTiers: OutcomeTier[] = [
     items: [
       "Capability architecture became the bridge to platform strategy — see BluAlliance",
       "Platform exploration enabled without re-litigating research foundations",
-      "Parallel SeamKit work maintained UI consistency while ecosystem work pursued coherence",
+      "Parallel Seamkit work maintained UI consistency while ecosystem work pursued coherence",
     ],
   },
 ];
@@ -356,7 +356,7 @@ export default function WorkforceEcosystemFlagshipCaseStudy() {
           The hardest part wasn&apos;t understanding workers. It was creating a shared model that product, business, and
           field teams could all use to reason about the workforce ecosystem. Running this alongside{" "}
           <Link href="/work/seamkit" style={{ color: "var(--fg)", textDecoration: "underline", textUnderlineOffset: 3 }}>
-            SeamKit
+            Seamkit
           </Link>{" "}
           surfaced a useful tension: <em>consistency</em> (shared UI baseline) vs <em>coherence</em> (experiences that
           fit frontline reality). Both are necessary — ecosystem models ensure product work stays coherent with how work
@@ -379,7 +379,7 @@ export default function WorkforceEcosystemFlagshipCaseStudy() {
           "Capability architecture became the handoff layer for BluAlliance platform strategy — see the next case study.",
           "Established shared language across Gates Foundation programme stakeholders, SeamlessHR product leadership, and field partners.",
           "Ecosystem Blueprint, Lifecycle Framework, and Service Blueprint remain durable strategic artefacts beyond any single product release.",
-          "Parallel SeamKit work ensured UI consistency would not come at the cost of frontline coherence when product surfaces shipped.",
+          "Parallel Seamkit work ensured UI consistency would not come at the cost of frontline coherence when product surfaces shipped.",
         ]}
       />
 

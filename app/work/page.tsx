@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import WorkListRow from "@/components/WorkListRow";
 import PageCrumbHeader from "@/components/PageCrumbHeader";
 import { getProject, getListableProjects, getProjectHref } from "@/lib/projects";
+import { getHighlights } from "@/lib/caseStudyHighlights";
 
 export const metadata: Metadata = {
   title: "Case Studies",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Case Studies — John Ohio",
     description:
-      "Selected work across enterprise SaaS, fintech, AI, and design systems — SeamKit, SeamlessHiring, FetsProza, IBEDC, Rivva, and more.",
+      "Selected work across enterprise SaaS, fintech, AI, and design systems: Seamkit, SeamlessHiring, FetsProza, IBEDC, Rivva, and more.",
     url: "/work",
     type: "website",
   },
@@ -20,25 +21,17 @@ export const metadata: Metadata = {
 const FEATURED = [
   {
     slug: "seamkit",
-    displayTitle: "SeamKit",
+    displayTitle: "Seamkit",
     description:
-      "A shared design system that standardized decisions before components, now governing how 12+ product teams build across the organization.",
-    metrics: [
-      { value: "12+", label: "teams onboarded" },
-      { value: "2.49M", label: "token insertions" },
-      { value: "88.9", label: "adoption score" },
-    ],
+      "A shared design system that standardized decisions before components, now governing how 12 product teams build across the organization.",
+    metrics: getHighlights("seamkit"),
   },
   {
     slug: "seamless-hiring",
     displayTitle: "SeamlessHiring",
     description:
       "Incremental modernization of the highest-friction hiring workflows, turning an underperforming add-on into a flagship module.",
-    metrics: [
-      { value: "75%", label: "higher satisfaction" },
-      { value: "↓50%", label: "support requests" },
-      { value: "↓24%", label: "application drop-offs" },
-    ],
+    metrics: getHighlights("seamless-hiring"),
   },
   {
     slug: "fetsproza",
@@ -46,24 +39,21 @@ const FEATURED = [
     companyOverride: "Fets · Nigeria",
     description:
       "The shared operating layer that unified a fragmented payment ecosystem and retired an external vendor.",
-    metrics: [
-      { value: "$1M+", label: "annual savings" },
-      { value: "2×", label: "transaction capacity" },
-    ],
+    metrics: getHighlights("fetsproza"),
   },
   {
     slug: "ibedc",
-    displayTitle: "IBEDC — Unified Billing System",
+    displayTitle: "IBEDC: Unified Billing System",
     description:
       "Consumer and field payment tools for one of Nigeria's largest electricity distributors, closing the gap between billing and reality.",
-    metrics: [{ value: "↓80%", label: "fraud reduction" }],
+    metrics: getHighlights("ibedc"),
   },
   {
     slug: "rivva",
     displayTitle: "Rivva",
     description:
       "Helping Rivva prepare a validated AI beta for launch by making AI scheduling easier to understand, more consistent, and ready for everyday use.",
-    metrics: [],
+    metrics: getHighlights("rivva"),
     coLed: true,
   },
   {
@@ -71,7 +61,7 @@ const FEATURED = [
     displayTitle: "Anchor",
     description:
       "Anchor preserves project knowledge so humans and AI can continue work instead of reconstructing context.",
-    metrics: [],
+    metrics: getHighlights("anchor"),
   },
 ] as const;
 
@@ -118,7 +108,7 @@ export default function WorkIndex() {
         company={"companyOverride" in item && item.companyOverride ? item.companyOverride : project.company}
         periodOrType={project.period}
         description={item.description}
-        metrics={[...item.metrics]}
+        metrics={item.metrics}
         project={project}
         variant="featured"
         ctaLabel={item.slug === "anchor" ? "Read case study →" : undefined}

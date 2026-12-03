@@ -2,12 +2,13 @@
 
 **Contract:** Handoff  
 **Problem coordinated:** What changed recently? What's next?  
-**Updated:** 2026-07-26
+**Updated:** 2026-12-03
 
 ---
 
 ## Delta
 
+- **Case-study content refresh (ADR-098, proposed):** Listing metrics single-sourced in `lib/caseStudyHighlights.ts` (SeamlessHiring headline corrected to 27→74 NPS; Results band relabelled; Rivva metrics on listings). Em-dash and negation-pattern sweep across Seamkit, SeamlessHiring, FetsProza, IBEDC, Rivva. Seamkit 06 Brand Layer (2026) chapter. IBEDC gains Context + Reflection, timeline realigned, no longer in progress. Spelling normalized to Seamkit / Fets. Open `[CONFIRM]` markers block merge.
 - **Anchor essay → Medium (ADR-096):** Articles removed from Anchor product chrome (Home → Docs → Case study). Homepage “Read the article →” and portfolio Writing point at Medium; `/anchor/articles` routes deleted with permanent redirects. Amends ADR-094.
 - **Medium essay on Writing:** *Every Team Thought They Had the Right Button* (Seamkit origin) linked under Design Systems on `/thinking`, homepage Writing band, and `lib/thinking.ts` search/graph catalog (friend URL for member-only read).
 - **Anchor homepage mechanism spine (ADR-095):** `/anchor` rewritten to Home→Problem→Approach→No magic→Try it→Principles; identity SVG in Problem; real portfolio `.anchor/config.json` + map targets as No-magic evidence; Try It uses *declares* wording (init does not discover paths). ADR-094 amended; Articles unchanged.
@@ -49,6 +50,8 @@
 
 ## Next
 
+- **Resolve `[CONFIRM]` markers** (Seamkit brand pipeline status, white paper link, IBEDC reflection) before merging ADR-098 PR.
+- **Delete or wire dead long-form fields** in `lib/projects.ts` for the five live studies (ADR-098 trade-off).
 - **Light-theme pass on marketing shell:** Confirm handoff-mapped tokens hold contrast on `/`, `/work`, `/about`, `/contact` (ADR-084 risk).
 - **Swap field note images:** Drop assets in `public/images/notes-ai/` (workflow, Nia, Smart Ranking, Anchor repo) — placeholders ship until then.
 - **Publish leadership essay:** When live, add URL/platform/date to homepage Writing (`app/page.tsx`) as a linked row.
@@ -60,10 +63,9 @@
 
 ## Branch / PR
 
-- **Branch:** `main` — PR **#222** merged (ADR-095 mechanism spine + ADR-096 essay → Medium / portfolio Writing)
+- **Branch:** `content/case-study-refresh` — draft PR (ADR-098). Parallel: `reskin/monochrome-editorial` (#223, ADR-097); expect a trivial conflict in `docs/adrs/index.md`, `LOG.md`, `ai/handoff.md` and one line in `app/work/page.tsx` when the second merges.
 - **Production:** https://johnohio.vercel.app
-- **Observation start:** 2026-07-03
-- **ADR impact:** ADR-095, ADR-096 (amends ADR-094)
+- **ADR impact:** ADR-098
 
 ## Session coordination
 
