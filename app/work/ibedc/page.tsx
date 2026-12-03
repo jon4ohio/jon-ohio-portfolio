@@ -14,37 +14,39 @@ import PrevNextNav from "@/components/case-study/PrevNextNav";
 import { getProject, getCaseStudyNeighbors } from "@/lib/projects";
 
 export const metadata: Metadata = {
-  title: "IBEDC — Unified Billing System",
+  title: "IBEDC: Unified Billing System",
   description:
-    "Built a unified billing system for Nigeria's largest electricity distributor by geographic coverage — shared transaction logic across digital and walk-in channels.",
+    "A unified billing system for Nigeria's largest electricity distributor by geographic coverage, with shared transaction logic across digital and walk-in channels.",
   alternates: { canonical: "/work/ibedc" },
 };
 
 const chapters: Chapter[] = [
   { id: "brief", label: "01 Brief" },
-  { id: "tensions", label: "02 Tensions" },
-  { id: "evidence", label: "03 Evidence" },
-  { id: "outcomes", label: "04 Outcomes" },
-  { id: "unlocks", label: "05 Foundations" },
+  { id: "context", label: "02 Context" },
+  { id: "tensions", label: "03 Tensions" },
+  { id: "evidence", label: "04 The System" },
+  { id: "outcomes", label: "05 Outcomes" },
+  { id: "unlocks", label: "06 Foundations" },
+  { id: "reflection", label: "07 Reflection" },
 ];
 
 const model: Phase[] = [
   {
     id: "model-1",
-    number: "Layer 1",
-    name: "Shared transaction logic",
-    description: "All payment flows resolve through one transaction structure",
+    number: "Part 1",
+    name: "Care App",
+    description: "Self-service payments on one transaction structure",
   },
   {
     id: "model-2",
-    number: "Layer 2",
-    name: "Dual interaction surfaces",
-    description: "Care App (self-service) + POS workflow (agent-assisted)",
+    number: "Part 2",
+    name: "Agent POS",
+    description: "Agent-assisted payments on the same structure",
   },
   {
     id: "model-3",
-    number: "Layer 3",
-    name: "Real-time operational visibility",
+    number: "Part 3",
+    name: "Operational visibility",
     description: "Transactions visible to staff; reconciliation becomes auditable",
   },
 ];
@@ -53,33 +55,33 @@ const outcomeTiers: OutcomeTier[] = [
   {
     category: "PRODUCT",
     items: [
-      "4.6★ — Play Store rating (2,800+ reviews)",
-      "↓30% — Call-centre volume",
-      "10k+ — App downloads in first 6 months",
+      "4.6★   Play Store rating (2,800+ reviews)",
+      "↓30%   Call-centre volume",
+      "10k+   App downloads in the first 6 months",
     ],
   },
   {
     category: "OPERATIONAL",
     items: [
-      "↓80% — Fraud reduction through unified records",
-      "Immediate — Token delivery (was 24–48h)",
-      "Real-time — Transaction visibility across all channels",
+      "↓80%   Fraud reduction through unified records",
+      "Immediate   Token delivery (was 24–48h)",
+      "Real-time   Transaction visibility across all channels",
     ],
   },
   {
     category: "SYSTEM",
     items: [
-      "3 — External utilities adopted the POS template",
-      "2.4M — Customers on unified billing system",
-      "1 — Shared transaction architecture across all touchpoints",
+      "3   External utilities adopted the POS template",
+      "2.4M   Customers on the unified billing system",
+      "1   Shared transaction architecture across all touchpoints",
     ],
   },
   {
     category: "WHAT CHANGED",
     items: [
-      "Portals — Fragmented third-party portals → unified billing model",
-      "Operations — Handwritten ledgers → real-time operational records",
-      "Transferability — Client-specific tool → transferable sector infrastructure",
+      "Fragmented third-party portals → one billing model",
+      "Handwritten ledgers → real-time operational records",
+      "Client-specific tool → transferable sector infrastructure",
     ],
   },
 ];
@@ -117,10 +119,10 @@ export default function IbedcFlagshipCaseStudy() {
 
       <FlagshipOpener
         microLabel={`${project.company} · ${project.period}`}
-        title={project.title.replace(" — Unified Billing System", "")}
+        title={project.title.replace(": Unified Billing System", "")}
         subtitle={project.subtitle}
-        thesis="Built fragmented third-party portals into a unified billing system across digital and walk-in channels."
-        abstract="Unified how payments behave across channels — shared transaction logic, dual surfaces, and operational visibility at public-sector scale."
+        thesis="Replaced fragmented third-party portals and handwritten ledgers with one billing system across digital and walk-in channels."
+        abstract="I designed the consumer app, the agent POS workflow, and the transaction model underneath both, so a payment behaves the same wherever it starts."
         impact={project.metrics}
         heroImage={{
           src: project.assets?.hero?.src ?? project.assets?.thumbnails?.[0]?.src,
@@ -130,9 +132,27 @@ export default function IbedcFlagshipCaseStudy() {
         workInProgress={project.workInProgress}
       />
 
-      <RailSection id="tensions" eyebrow="02 Core Tensions" title="What made this hard">
+      <RailSection id="context" eyebrow="02 Context" title="Manual billing at utility scale">
+        <p style={{ margin: 0, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }}>
+          IBEDC is Nigeria&apos;s largest electricity distributor by geographic coverage, serving more than 2.4 million
+          customers across five states. Despite that scale, billing was almost entirely manual. Walk-in centres ran on
+          handwritten ledgers, and customers were routed through a fragmented set of third-party portals (FETSwallet,
+          Bypower, bank USSD) with no consistent experience across any of them.
+        </p>
+        <p style={{ ...{ margin: 0, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }, marginTop: 18 }}>
+          Token SMS often arrived 24–48 hours after payment, revenue leaked through unreconciled transactions, and support
+          tickets doubled year on year.
+        </p>
+        <p style={{ ...{ margin: 0, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }, marginTop: 18 }}>
+          I worked with the Fets engineering team to map the existing billing and token workflows before redesigning them
+          end to end, then validated the designs with IBEDC field staff before rollout. The bar was that customers could
+          pay on their own and staff could resolve any issue without escalating to a supervisor.
+        </p>
+      </RailSection>
+
+      <RailSection id="tensions" eyebrow="03 Core Tensions" title="What made this hard">
         <p style={{ margin: 0, fontSize: 15, color: "var(--fg-muted)", lineHeight: 1.6, maxWidth: 640 }}>
-          Three system failures that made fragmentation dangerous, not just inconvenient.
+          Three failures that made fragmentation dangerous rather than merely inconvenient.
         </p>
         <TensionCards
         embedded
@@ -153,37 +173,37 @@ export default function IbedcFlagshipCaseStudy() {
             number: "03",
             title: "No operational visibility",
             body:
-              "Staff at walk-in centres had no real-time view of transactions. Fraud was undetectable, disputes unresolvable, and revenue leakage structural — because there was no unified record of what had been paid, by whom, and through which channel.",
+              "Staff at walk-in centres had no real-time view of transactions. With no unified record of what had been paid, by whom, and through which channel, fraud went undetected, disputes stayed unresolved, and revenue leaked by design.",
           },
         ]}
         />
         <p style={{ marginTop: 32, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }}>
-          The solution was not to digitise payments, but to unify how payments behave across channels — regardless of where the
-          transaction originates.
+          Digitising payments wasn&apos;t enough. Payments had to behave the same way across channels, wherever a
+          transaction started.
         </p>
       </RailSection>
 
-      <RailSection id="evidence" eyebrow="03 Evidence in practice">
+      <RailSection id="evidence" eyebrow="04 The System">
         <PhaseTimeline phases={model} />
       </RailSection>
 
       <div style={{ marginTop: 28, display: "flex", flexDirection: "column", gap: 96 }}>
         <EvidenceModule
           id="model-1"
-          phase="Surface 1 — IBEDC Care App"
+          phase="Part 1 · IBEDC Care App"
           layout="rail"
-          challenge="Self-service consumer experience: payment channel selection (bank transfer, Quickteller, FETS), token generation, and payment confirmation — designed for independent use without agent support."
-          intervention="Multi-channel payment flow unified under a single billing model — customers choose method, system resolves identically."
+          challenge="Customers needed to choose a payment channel (bank transfer, Quickteller, Fets), get a token, and confirm payment without an agent's help."
+          intervention="One multi-channel payment flow on a single billing model: customers pick the method, and the system resolves every method the same way."
           figure={{
             figure: 1,
-            label: "Care App — payment flow",
+            label: "Care App payment flow",
             imageSrc: "/assets/work/ibedc/block-care-app-ui.png",
             imageAlt: "IBEDC Care App: multi-channel payment flow and success state",
             caption:
-              "IBEDC Care App: bank transfer, Quickteller, FETS, and payment success — multiple channels, one system.",
+              "IBEDC Care App: bank transfer, Quickteller, Fets, and payment success. Several channels, one system.",
             decisionNotes: [
-              "Dual-surface approach chosen over digital-only — walk-in customers represent the majority of IBEDC's 2.4M customer base",
-              "Shared transaction logic makes the model transferable — same architecture deployed by 3 external utilities",
+              "Two surfaces instead of digital-only, because walk-in customers are the majority of IBEDC's 2.4M customer base",
+              "Shared transaction logic made the model transferable; three external utilities now run the same architecture",
               "Field validation with IBEDC staff before rollout confirmed that design assumptions matched operational reality",
             ],
           }}
@@ -193,10 +213,10 @@ export default function IbedcFlagshipCaseStudy() {
 
         <EvidenceModule
           id="model-2"
-          phase="Surface 2 — Agent POS Workflow"
+          phase="Part 2 · Agent POS workflow"
           layout="rail"
-          challenge="Walk-in centre operations: agent login, bill lookup, payment initiation, and receipt printing. Agents step in and continue any transaction without switching systems or reprocessing."
-          intervention="POS terminal workflow built on the same transaction logic as the app — agents and customers operate from one shared system."
+          challenge="Walk-in centres needed agent login, bill lookup, payment, and receipt printing, with agents able to pick up any transaction without switching systems or reprocessing it."
+          intervention="A POS terminal workflow on the same transaction logic as the app, so agents and customers work from one shared record."
           figure={{
             figure: 2,
             label: "POS terminal interface",
@@ -214,10 +234,10 @@ export default function IbedcFlagshipCaseStudy() {
 
         <EvidenceModule
           id="model-3"
-          phase="Layer 3 — Real-time visibility"
+          phase="Part 3 · Real-time visibility"
           layout="rail"
-          challenge="Token delivery became immediate. Transactions visible to staff at point of interaction. Disputes resolvable without escalation."
-          intervention="Unified transaction record made reconciliation auditable across every channel — fraud detectable, revenue trackable."
+          challenge="Staff couldn't see transactions as they happened, so token delays turned into support calls and disputes had no record to check against."
+          intervention="One transaction record visible at the point of interaction, making reconciliation auditable across channels, fraud detectable, and token delivery immediate."
           figure={{
             figure: 3,
             label: "Customer journey across touchpoints",
@@ -233,18 +253,31 @@ export default function IbedcFlagshipCaseStudy() {
         />
       </div>
 
-      <RailSection id="outcomes" eyebrow="04 Outcomes" title="What the system delivered">
+      <RailSection id="outcomes" eyebrow="05 Outcomes" title="What the system delivered">
         <OutcomeCards tiers={outcomeTiers} />
       </RailSection>
 
       <UnlockPanel
-        label="05 Foundations"
+        label="06 Foundations"
         items={[
-          "The dual-surface model — validated at 2.4 million customer scale — established the template adopted by three external utilities without rebuilding from scratch.",
-          "Shared transaction logic proved that digital and physical payment channels don't need separate systems. The same principle now applies to every utility operator that adopted the POS template.",
-          "IBEDC was the first implementation. The operational model — shared logic, dual surfaces, real-time visibility — is the template.",
+          "The dual-surface model, proven at 2.4 million customers, became the template three external utilities adopted without rebuilding from scratch.",
+          "Shared transaction logic showed that digital and physical payment channels don't need separate systems, and every operator on the POS template inherits that.",
+          "IBEDC was the first implementation. The template is the operating model underneath it: shared logic, two surfaces, real-time visibility.",
         ]}
       />
+
+      <RailSection id="reflection" eyebrow="07 Reflection" title="What IBEDC taught me">
+        <div style={{ maxWidth: 640, paddingBottom: 48 }}>
+          <p style={{ margin: 0, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }}>
+            In a prepaid system, latency is a product decision. A token that arrives a day late isn&apos;t a backend detail
+            when a household has paid and is still sitting in the dark. Designing the transaction record first and the
+            screens second is what let the same model move to three other utilities without a rebuild.
+          </p>
+          <p style={{ ...{ margin: 0, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }, marginTop: 18, color: "var(--fg-muted)" }}>
+            [CONFIRM: reflection drafted from the case study; rewrite in your own words or approve]
+          </p>
+        </div>
+      </RailSection>
 
       <PrevNextNav prev={prev} next={next} />
     </div>

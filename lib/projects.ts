@@ -136,7 +136,7 @@ export const projects: Project[] = [
         {
           title: "Token architecture before components",
           body:
-            "Introduced layered token architecture (primitives → semantic → component) before shipping a shared component library — trading six weeks of visible output for a system where brand updates propagate in one release cycle.",
+            "Introduced layered token architecture (primitives → semantic → component) before shipping a shared component library, trading six weeks of visible output for a system where brand updates propagate in one release cycle.",
         },
         {
           title: "Lifecycle and contribution governance",
@@ -146,14 +146,15 @@ export const projects: Project[] = [
         {
           title: "Co-created adoption",
           body:
-            "Established shared design–development workflows through audits and working sessions before mandates — adoption through influence, not top-down enforcement.",
+            "Established shared design–development workflows through audits and working sessions before any mandate, so adoption came through influence rather than top-down enforcement.",
         },
       ],
       led: [
         "Token architecture and taxonomy",
         "Governance model and contribution SOP",
         "System health instrumentation and adoption tracking",
-        "Documentation platform (SeamKit Internal Toolkit)",
+        "Documentation platform (Seamkit Internal Toolkit)",
+        "Multi-client brand layer audit and @seamkit/brand onboarding pipeline (2026)",
       ],
       partneredOn: ["Vue component library implementation", "Figma token sync and engineering integration"],
     },
@@ -176,7 +177,7 @@ export const projects: Project[] = [
       "The governing decision: architecture before components. The faster path was to ship components immediately — visible deliverables, early wins, teams see something working. The right path was to establish the token layer first, then the governance model, then components on foundations that could scale. That decision cost roughly six weeks of visible output. The payoff was a system where a brand update touches one layer and propagates across every product in a single release cycle. Without that decision, Seamkit would have become the same problem it was built to replace.\n\n" +
       "Three structural decisions defined what Seamkit became.\n\n" +
       "Layered token architecture. Tokens are organised in three tiers: primitive values (the raw design decisions — colour, spacing, typography, radius), semantic tokens (purpose-driven mappings that give primitives meaning in context), and component-level tokens (overrides scoped to specific components). This separation determines whether a design system can scale or collapses into exceptions. The final taxonomy: 581 primitives, 488 component tokens, 349 colour tokens, consumed by design and engineering through a Figma token sync and a Vue component library.\n\n" +
-      "Distributed governance. A design system without governance is a shared folder. Seamkit introduced a five-stage component lifecycle — proposal, draft, review, stable, deprecated — and three governance cadences: Token Council (bi-weekly), Component Review Board (monthly), Pattern Steering Group (quarterly). Every designer and engineer had a defined path to influence the system. The SeamKit Internal Toolkit — documentation covering tokens, components, patterns, and visual language guidelines — made governance self-serve. The 91.1/100 trust score did not come from a well-organised Figma library. It came from teams who could see how decisions were made and trusted the process.\n\n" +
+      "Distributed governance. A design system without governance is a shared folder. Seamkit introduced a five-stage component lifecycle — proposal, draft, review, stable, deprecated — and three governance cadences: Token Council (bi-weekly), Component Review Board (monthly), Pattern Steering Group (quarterly). Every designer and engineer had a defined path to influence the system. The Seamkit Internal Toolkit — documentation covering tokens, components, patterns, and visual language guidelines — made governance self-serve. The 91.1/100 trust score did not come from a well-organised Figma library. It came from teams who could see how decisions were made and trusted the process.\n\n" +
       "Adoption through co-creation. Rather than distribute standards and enforce them, each product team received a design audit of their existing patterns and a working session to surface real constraints before Seamkit's contribution model was finalised. Those constraints shaped the system. Each of the 12 teams received structured onboarding with Seamkit embedded as the default starting point for new work. Rollout was deliberately incremental — a forced migration at platform scale would have generated resentment rather than adoption. System health was tracked through Figma analytics: insertion volumes, component usage frequency, and detach behaviour. Detach rate remained low throughout, indicating the system held under real product pressure.\n\n" +
       "Key tradeoffs. Every decision cost something. Prioritising token architecture over early component delivery delayed visible progress by six weeks — stakeholder pressure to show output was real, and the cost was carried. Choosing incremental rollout over full migration extended the coexistence period between Seamkit and legacy patterns; the benefit was a team that chose the system rather than one that was forced onto it. Running design audits per team before finalising contribution rules added months to the definition phase; the result was governance shaped by the people who would live with it. Standardisation versus product autonomy was never fully resolved, by design — the boundary between what belongs in shared infrastructure and what stays product-specific is an ongoing governance decision, not a fixed rule.",
     impact:
@@ -194,20 +195,20 @@ export const projects: Project[] = [
       thumbnails: [
         {
           src: "/assets/work/seamkit/preview-hero.png",
-          alt: "SeamKit enterprise design system case study header",
+          alt: "Seamkit enterprise design system case study header",
           width: 1024,
           height: 608,
         },
         {
           src: "/assets/work/seamkit/block-token-hierarchy.png",
-          alt: "SeamKit three-tier token hierarchy — Core, Decision, Component",
+          alt: "Seamkit three-tier token hierarchy: Core, Decision, Component",
           width: 1472,
           height: 778,
         },
       ],
       hero: {
         src: "/assets/work/seamkit/preview-hero.png",
-        alt: "SeamKit enterprise design system case study header",
+        alt: "Seamkit enterprise design system case study header",
         width: 1024,
         height: 608,
       },
@@ -221,7 +222,7 @@ export const projects: Project[] = [
             alt: "Collaborative workshop UI audit session on FigJam",
             width: 2384,
             height: 1397,
-            caption: "Evidence behind the decision — workshop audit of fragmented libraries.",
+            caption: "Evidence behind the decision: workshop audit of fragmented libraries.",
           },
         },
         {
@@ -230,7 +231,7 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/seamkit/block-token-hierarchy.png",
-            alt: "Three-tier token hierarchy — primitives, semantic tokens, component tokens",
+            alt: "Three-tier token hierarchy: primitives, semantic tokens, component tokens",
             width: 1472,
             height: 778,
             caption:
@@ -243,7 +244,7 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/seamkit/block-token-studio.png",
-            alt: "SeamKit token taxonomy in Token Studio",
+            alt: "Seamkit token taxonomy in Token Studio",
             width: 1464,
             height: 930,
             caption: "Token Studio variables panel consumed by design and engineering.",
@@ -257,10 +258,10 @@ export const projects: Project[] = [
           images: [
             {
               src: "/assets/work/seamkit/block-governance.png",
-              alt: "SeamKit governance workflow and contribution model",
+              alt: "Seamkit governance workflow and contribution model",
               width: 1464,
               height: 986,
-              caption: "Governance workflow — lifecycle, review, and contribution cadences.",
+              caption: "Governance workflow: lifecycle, review, and contribution cadences.",
             },
             {
               src: "/assets/work/seamkit/block-adoption-analytics.png",
@@ -294,7 +295,7 @@ export const projects: Project[] = [
     company: "SeamlessHR",
     period: "Mar 2022 – Mar 2025",
     summary:
-      "Led a phased rebuild of SeamlessHR's recruitment product — coordinating PM, engineering, CX, and sales to restore workflow trust and reposition RMS as a flagship enterprise module.",
+      "Led a phased rebuild of SeamlessHR's recruitment product, coordinating PM, engineering, CX, and sales to restore workflow trust and reposition RMS as a flagship enterprise module.",
     role: "Lead Product Designer",
     scope:
       "Applicant and recruiter workflows, research synthesis, roadmap definition, and cross-functional delivery with PM, engineering, CX, and sales.",
@@ -380,7 +381,7 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/seamless-hiring/block-pain-points.png",
-            alt: "Pain point discovery — interviews, synthesis, and key insights",
+            alt: "Pain point discovery: interviews, synthesis, and key insights",
             width: 1464,
             height: 1651,
             caption: "Research-led problem framing: what broke down for recruiters and applicants.",
@@ -394,7 +395,7 @@ export const projects: Project[] = [
           images: [
             {
               src: "/assets/work/seamless-hiring/block-gallery-1.png",
-              alt: "TL;DR metrics table — SeamlessHiring measurable impact",
+              alt: "TL;DR metrics table: SeamlessHiring measurable impact",
               width: 1464,
               height: 647,
               caption: "Impact snapshot (TL;DR section).",
@@ -431,8 +432,8 @@ export const projects: Project[] = [
     company: "Funds and Electronic Transfer Solutions (Fets) · Nigeria",
     period: "2024 · 8 months",
     summary:
-      "Designed the operating platform that unified a fragmented payment ecosystem—replacing vendor dependency with an owned financial operating model at production scale.",
-    role: "Product Design Lead — workflow prioritization, operating model, CTO alignment (0→1, no dedicated PM).",
+      "Designed the operating platform that unified a fragmented payment ecosystem, replacing vendor dependency with an owned financial operating model at production scale.",
+    role: "Product Design Lead: workflow prioritization, operating model, CTO alignment (0→1, no dedicated PM).",
     scope:
       "Eleven operational workflows; four decisions that changed how the business ran.",
     metrics: [
@@ -443,7 +444,7 @@ export const projects: Project[] = [
     ],
     brief: {
       blocks: [
-        { label: "Role", value: "Product Design Lead — 0→1, no PM" },
+        { label: "Role", value: "Product Design Lead · 0→1, no PM" },
         { label: "Team", value: "Engineering squad · CTO · Financial domain experts" },
         {
           label: "Responsibility",
@@ -467,7 +468,7 @@ export const projects: Project[] = [
         },
         {
           title: "Consistency across roles",
-          body: "One operating model across workflows — not eleven disconnected modules.",
+          body: "One operating model across workflows instead of eleven disconnected modules.",
         },
       ],
       productImpact: [
@@ -511,20 +512,20 @@ export const projects: Project[] = [
       thumbnails: [
         {
           src: "/assets/work/fetsproza/preview-hero.gif",
-          alt: "FetsProza operating platform — product overview and operator workflows at production scale",
+          alt: "FetsProza operating platform: product overview and operator workflows at production scale",
           width: 1920,
           height: 1147,
         },
         {
           src: "/assets/work/fetsproza/thumb-2.png",
-          alt: "Transaction monitoring — operator visibility into transaction health without engineering escalation",
+          alt: "Transaction monitoring: operator visibility into transaction health without engineering escalation",
           width: 1920,
           height: 1034,
         },
       ],
       hero: {
         src: "/assets/work/fetsproza/preview-hero.gif",
-        alt: "FetsProza operating platform — product overview and operator workflows at production scale",
+        alt: "FetsProza operating platform: product overview and operator workflows at production scale",
         width: 1920,
         height: 1147,
       },
@@ -537,7 +538,7 @@ export const projects: Project[] = [
           images: [
             {
               src: "/assets/work/fetsproza/block-module-payment.png",
-              alt: "Evidence: business teams configure products with validation — no engineering queue",
+              alt: "Evidence: business teams configure products with validation: no engineering queue",
               width: 1920,
               height: 1034,
               caption: "Product configuration: governed self-service setup with validation and guardrails.",
@@ -557,7 +558,7 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/fetsproza/block-outcome.png",
-            alt: "Verified production metrics — cost, throughput, and volume at scale",
+            alt: "Verified production metrics: cost, throughput, and volume at scale",
             width: 2384,
             height: 1778,
             caption: "Measurable impact: cost savings, throughput, and white-label positioning.",
@@ -605,20 +606,20 @@ export const projects: Project[] = [
       thumbnails: [
         {
           src: "/assets/work/orchestrated-portfolio/preview-16x9.png",
-          alt: "Agentic Portfolio — homepage hero with nav, headline, CTAs, and metrics strip",
+          alt: "Agentic Portfolio: homepage hero with nav, headline, CTAs, and metrics strip",
           width: 1024,
           height: 576,
         },
         {
           src: "/assets/work/orchestrated-portfolio/system-diagram.png",
-          alt: "Multi-agent portfolio system diagram — roles, infrastructure layers, and bidirectional Figma–code loop",
+          alt: "Multi-agent portfolio system diagram: roles, infrastructure layers, and bidirectional Figma–code loop",
           width: 1024,
           height: 768,
         },
       ],
       hero: {
         src: "/assets/work/orchestrated-portfolio/preview-16x9.png",
-        alt: "Agentic Portfolio — homepage hero with nav, headline, CTAs, and metrics strip",
+        alt: "Agentic Portfolio: homepage hero with nav, headline, CTAs, and metrics strip",
         width: 1024,
         height: 576,
       },
@@ -632,7 +633,7 @@ export const projects: Project[] = [
             alt: "Multi-agent portfolio system: orchestrator, reasoning tools, infrastructure layers, and bidirectional Figma–code loop.",
             width: 1024,
             height: 768,
-            caption: "Orchestrator, tools, shared state, ADRs, deploy — and the Figma MCP loop.",
+            caption: "Orchestrator, tools, shared state, ADRs, deploy: and the Figma MCP loop.",
           },
         },
         {
@@ -675,7 +676,7 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/orchestrated-portfolio/figma-export.png",
-            alt: "Figma workspace with portfolio case study artboards — About, BluAlliance, SeamlessHiring, Seamkit, FetsProza",
+            alt: "Figma workspace with portfolio case study artboards: About, BluAlliance, SeamlessHiring, Seamkit, FetsProza",
             width: 1024,
             height: 768,
             caption: "Figma case study pages kept in sync with what shipped.",
@@ -704,16 +705,16 @@ export const projects: Project[] = [
   },
   {
     slug: "ibedc",
-    title: "IBEDC — Unified Billing System",
+    title: "IBEDC: Unified Billing System",
     subtitle: "Care App + POS System",
     category: "Scalable Systems",
     company: "Fets × IBEDC",
     period: "2022 – 2024",
     summary:
-      "IBEDC moved from fragmented third-party portals and manual walk-in workflows to a unified billing system — shared transaction logic across every touchpoint.",
+      "IBEDC moved from fragmented third-party portals and manual walk-in workflows to a unified billing system with shared transaction logic across every touchpoint.",
     role: "Lead Product Designer for customer and operational experiences.",
     scope:
-      "Consumer app design (IBEDC Care — B2C + customer relations), POS terminal workflow for walk-in centres, unified transaction architecture across channels, and operational visibility/reconciliation model.",
+      "Consumer app design (IBEDC Care: B2C and customer relations), POS terminal workflow for walk-in centres, unified transaction architecture across channels, and operational visibility/reconciliation model.",
     metrics: [
       { value: "4.6★", label: "Play Store (2,800+ reviews)" },
       { value: "↓30%", label: "Call-centre volume" },
@@ -735,7 +736,7 @@ export const projects: Project[] = [
         {
           title: "One billing system across channels",
           body:
-            "Unified transaction logic across consumer app and walk-in POS — one billing system, not channel silos.",
+            "Unified transaction logic across the consumer app and walk-in POS: one billing system instead of channel silos.",
         },
         {
           title: "Operations visibility before scale",
@@ -756,7 +757,7 @@ export const projects: Project[] = [
       commercialShiftTop: "Fragmented third-party portals, handwritten ledgers, 24–48h token delays",
       commercialShiftBottom: "→ Unified billing system with shared transaction logic across all touchpoints",
       led: [
-        "Consumer app design (IBEDC Care — B2C + customer relations)",
+        "Consumer app design (IBEDC Care: B2C and customer relations)",
         "POS terminal workflow for walk-in centres",
         "Unified transaction architecture across digital and in-person channels",
         "Operational visibility and reconciliation model",
@@ -779,32 +780,32 @@ export const projects: Project[] = [
       "IBEDC's billing and payments moved from paper and third-party fragmentation to a unified digital system. In the first year, payment times dropped 30% and customer satisfaction increased 40%. The Care App earned a 4.6-star Play Store rating across 2,800+ reviews. Call-centre volume fell 30% as token delays vanished. The POS workflow, validated at IBEDC scale, was adopted by three external utilities — proving the template transferred beyond a single client.",
     tags: ["FinTech", "Utilities", "Mobile App", "POS", "Public Sector", "Service Design", "0→1"],
     featured: true,
-    workInProgress: true,
+    workInProgress: false,
     assets: {
       thumbnails: [
         {
           src: "/assets/work/ibedc/preview-16x9.png",
-          alt: "IBEDC — unified billing system preview",
+          alt: "IBEDC: unified billing system preview",
           width: 2752,
           height: 1548,
         },
         {
           src: "/assets/work/ibedc/thumb-2.png",
-          alt: "Overview — unified billing model objective for IBEDC",
+          alt: "Overview: unified billing model objective for IBEDC",
           width: 2196,
           height: 770,
         },
       ],
       hero: {
         src: "/assets/work/ibedc/preview-16x9.png",
-        alt: "IBEDC — unified billing system case study header",
+        alt: "IBEDC: unified billing system case study header",
         width: 2752,
         height: 1548,
       },
       blocks: [
         {
           kind: "callout",
-          title: "Impact — first year in production",
+          title: "Impact: first year in production",
           body:
             "4.6★ Play Store rating across 2,800+ reviews · ↓30% call-centre volume · ↓80% fraud reduction · POS template adopted by 3 external utilities.",
         },
@@ -814,7 +815,7 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/ibedc/block-customer-journey.png",
-            alt: "Customer journey user flow — IBEDC digital touchpoints across app and walk-in",
+            alt: "Customer journey user flow: IBEDC digital touchpoints across app and walk-in",
             width: 2197,
             height: 1487,
             caption: "Customer journey: self-service and agent-assisted flows sharing the same underlying transaction logic.",
@@ -831,7 +832,7 @@ export const projects: Project[] = [
               alt: "POS payment user flow for walk-in centres",
               width: 3024,
               height: 1330,
-              caption: "POS payment flow — agent-assisted transactions in walk-in centres.",
+              caption: "POS payment flow: agent-assisted transactions in walk-in centres.",
             },
             {
               src: "/assets/work/ibedc/block-pos-ui.png",
@@ -848,11 +849,11 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/ibedc/block-care-app-ui.png",
-            alt: "IBEDC Care App — multi-channel payment flow",
+            alt: "IBEDC Care App: multi-channel payment flow",
             width: 1024,
             height: 526,
             caption:
-              "IBEDC Care App: bank transfer, Quickteller, FETS, and payment success — multiple payment channels unified under the same billing model.",
+              "IBEDC Care App: bank transfer, Quickteller, Fets, and payment success, with every channel on the same billing model.",
             backdropColor: "#ffffff",
           },
         },
@@ -862,11 +863,11 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/ibedc/block-additional-wins.png",
-            alt: "IBEDC additional outcomes — feedback, POS template adoption",
+            alt: "IBEDC additional outcomes: feedback, POS template adoption",
             width: 2432,
             height: 1883,
             caption:
-              "The POS template validated at IBEDC scale — adopted by three external utilities, proving the model transfers beyond a single implementation.",
+              "The POS template, proven at IBEDC scale and adopted by three external utilities.",
           },
         },
         {
@@ -890,7 +891,7 @@ export const projects: Project[] = [
     scope:
       "Product experience, AI interaction design, Nia conversational UX, cross-platform interaction rules, and engineering collaboration across web, iOS, and Android.",
     metrics: [
-      { value: "#4", label: "Product Hunt — release day" },
+      { value: "#4", label: "Product Hunt on release day" },
       { value: "500+", label: "Downloads following launch" },
       { value: "30+", label: "Paying customers" },
       { value: "~10%", label: "Conversion rate" },
@@ -910,14 +911,14 @@ export const projects: Project[] = [
       thumbnails: [
         {
           src: "/assets/work/rivva/rivva-hero.png",
-          alt: "Rivva — desktop calendar and Nia mobile scheduling with Product Hunt badge",
+          alt: "Rivva: desktop calendar and Nia mobile scheduling with Product Hunt badge",
           width: 1024,
           height: 491,
         },
       ],
       hero: {
         src: "/assets/work/rivva/rivva-hero.png",
-        alt: "Rivva — desktop calendar and Nia mobile scheduling with Product Hunt badge",
+        alt: "Rivva: desktop calendar and Nia mobile scheduling with Product Hunt badge",
         width: 1024,
         height: 491,
       },
@@ -934,7 +935,7 @@ export const projects: Project[] = [
       "A case study in designing a coordination architecture so humans and AI continue from durable project context instead of reconstructing it.",
     role: "Creator · Design Engineer",
     scope:
-      "Systems judgment across responsibility contracts, product narrative, Capability API, and a thin runtime — with a separate product website for adoption.",
+      "Systems judgment across responsibility contracts, product narrative, Capability API, and a thin runtime, with a separate product website for adoption.",
     metrics: [
       { value: "5", label: "architectural shifts" },
       { value: "0.1.0", label: "runtime on npm" },
@@ -960,14 +961,14 @@ export const projects: Project[] = [
       thumbnails: [
         {
           src: "/assets/work/anchor/preview-16x9.png",
-          alt: "Anchor case study — systems judgment narrative with product website link",
+          alt: "Anchor case study: systems judgment narrative with product website link",
           width: 1024,
           height: 533,
         },
       ],
       hero: {
         src: "/assets/work/anchor/preview-16x9.png",
-        alt: "Anchor case study — systems judgment narrative with product website link",
+        alt: "Anchor case study: systems judgment narrative with product website link",
         width: 1024,
         height: 533,
       },
@@ -1165,7 +1166,7 @@ export const projects: Project[] = [
       ],
       hero: {
         ...placeholderHero,
-        alt: "[Replace] Workforce Ecosystem case study hero — research and service design artefacts",
+        alt: "[Replace] Workforce Ecosystem case study hero: research and service design artefacts",
       },
       blocks: [
         {
@@ -1174,7 +1175,7 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/_placeholders/hero.svg",
-            alt: "[Replace] Research Overview Board — multi-country synthesis",
+            alt: "[Replace] Research Overview Board: multi-country synthesis",
             width: 2400,
             height: 1350,
             caption:
@@ -1200,7 +1201,7 @@ export const projects: Project[] = [
           treatment: "plain",
           image: {
             src: "/assets/work/_placeholders/hero.svg",
-            alt: "[Replace] Lifecycle Framework — Discover through Thrive",
+            alt: "[Replace] Lifecycle Framework: Discover through Thrive",
             width: 2400,
             height: 1350,
             caption:
@@ -1304,7 +1305,7 @@ export const projects: Project[] = [
       ],
       hero: {
         ...placeholderHero,
-        alt: "[Replace] BluAlliance platform case study hero — experience portfolio overview",
+        alt: "[Replace] BluAlliance platform case study hero: experience portfolio overview",
       },
       blocks: [
         {

@@ -18,7 +18,7 @@ const SNAPSHOT_THESIS_LEAD =
   "Designing the operating platform that unified a fragmented payment ecosystem.";
 
 const SNAPSHOT_THESIS =
-  "FETS wasn't constrained by missing payment capabilities—it was constrained by fragmented infrastructure. Every customer transaction depended on multiple vendor-managed systems working together, making failures expensive, difficult to diagnose, and increasingly costly to operate.";
+  "Fets had the payment capabilities. What held it back was fragmented infrastructure: every customer transaction depended on several vendor-managed systems working together, so failures were expensive, hard to diagnose, and costlier to operate with each new integration.";
 
 const SNAPSHOT_ABSTRACT =
   "FetsProza became the operational platform that unified those services into a single transaction lifecycle. With no dedicated Product Manager, I led product definition alongside the CTO, translating distributed financial infrastructure into workflows business teams could operate at scale.";
@@ -26,7 +26,7 @@ const SNAPSHOT_ABSTRACT =
 export const metadata: Metadata = {
   title: STORY_TITLE,
   description:
-    "Enterprise payment orchestration case study: designing the operating platform that unified FETS's fragmented ecosystem — $1M+ vendor savings at production scale. By John Ohio.",
+    "Enterprise payment orchestration case study: designing the operating platform that unified Fets's fragmented ecosystem and saved $1M+ a year in vendor costs at production scale. By John Ohio.",
   alternates: { canonical: "/work/fetsproza" },
 };
 
@@ -107,14 +107,14 @@ export default function FetsprozaFlagshipCaseStudy() {
         sectionId="snapshot"
         microLabel={`${project.company} · ${project.period}`}
         title={STORY_TITLE}
-        subtitle="Enterprise operating platform for FETS."
+        subtitle="Enterprise operating platform for Fets."
         thesisLead={SNAPSHOT_THESIS_LEAD}
         thesis={SNAPSHOT_THESIS}
         abstract={SNAPSHOT_ABSTRACT}
         impact={project.metrics}
         heroImage={{
           src: "/assets/work/fetsproza/preview-hero.gif",
-          alt: "FetsProza operating platform — product overview and operator workflows at production scale",
+          alt: "FetsProza operating platform: product overview and operator workflows at production scale",
           embedChrome: "evidence",
           chromeSize: "hero",
           restartGifOnVisible: true,
@@ -126,7 +126,7 @@ export default function FetsprozaFlagshipCaseStudy() {
       />
 
       <section
-        aria-label="Orchestration shift — before and after"
+        aria-label="Orchestration shift, before and after"
         style={{ maxWidth: 1240, margin: "40px auto 0", padding: "0 24px" }}
       >
         <div style={{ borderRadius: 24, overflow: "hidden" }}>
@@ -150,8 +150,8 @@ export default function FetsprozaFlagshipCaseStudy() {
             operational cost with every new integration.
           </p>
           <p style={{ marginTop: 18, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75 }}>
-            The challenge wasn&apos;t designing payment experiences or replacing software—it was coordinating how an entire
-            financial business operated through one platform.
+            So the design problem was coordination: getting an entire financial business to operate through one
+            platform.
           </p>
         </div>
 
@@ -163,7 +163,7 @@ export default function FetsprozaFlagshipCaseStudy() {
             {
               number: "01",
               title: "Configuration dependency",
-              body: "Business changes queued behind engineering — every product update waited on development capacity.",
+              body: "Business changes queued behind engineering. Every product update waited on development capacity.",
             },
             {
               number: "02",
@@ -185,16 +185,16 @@ export default function FetsprozaFlagshipCaseStudy() {
 
         <p style={{ marginTop: 28, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }}>
           The redesign ultimately spanned eleven connected workflows. Rather than documenting every screen, this case
-          study focuses on the <strong>four decisions</strong> that fundamentally changed how the business operated.
+          study focuses on the <strong>four decisions</strong> that changed how the business operated.
         </p>
 
         <div style={{ marginTop: 32 }}>
           <AnnotatedFigure
             figure={0}
-            label="Platform scope — eleven operational workflows"
+            label="Platform scope: eleven operational workflows"
             caption="Login · Users · Accounts · Products · Configuration · Transactions · Settlements"
             imageSrc="/assets/work/fetsproza/block-platform-scope.png"
-            imageAlt="Platform overview — eleven operational workflows across access, accounts, products, and operations"
+            imageAlt="Platform overview: eleven operational workflows across access, accounts, products, and operations"
             decisionNotes={[]}
           />
         </div>
@@ -204,16 +204,16 @@ export default function FetsprozaFlagshipCaseStudy() {
         <div style={{ maxWidth: 640, display: "flex", flexDirection: "column", gap: 16 }}>
           <p style={{ fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, margin: 0 }}>
             Rather than continuing to integrate independent platforms, we designed FetsProza around a unified orchestration
-            model. Every operational workflow — from configuration to reconciliation — would operate on a{" "}
+            model. Every operational workflow, from configuration to reconciliation, would run on a{" "}
             <strong style={{ color: "var(--fg)" }}>single source of transaction truth</strong>.
           </p>
           <p style={{ fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, margin: 0 }}>
             <strong style={{ color: "var(--fg)" }}>Configuration over engineering.</strong> Business-team ownership of
-            product setup over engineering throughput — longer guided forms to prevent costly production mistakes.
+            product setup, even if that meant longer guided forms, to prevent costly production mistakes.
           </p>
           <p style={{ fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, margin: 0 }}>
             <strong style={{ color: "var(--fg)" }}>Visibility over investigation.</strong> Real-time transaction health at
-            the point of work — not simplified dashboards that hide daily operator work.
+            the point of work, instead of simplified dashboards that hide what operators actually do.
           </p>
           <p style={{ fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, margin: 0 }}>
             <strong style={{ color: "var(--fg)" }}>Dense doesn&apos;t mean difficult.</strong> Scan-friendly density over
@@ -221,14 +221,14 @@ export default function FetsprozaFlagshipCaseStudy() {
           </p>
           <p style={{ fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, margin: 0 }}>
             <strong style={{ color: "var(--fg)" }}>Consistency across roles.</strong> One operating model across
-            workflows — not eleven disconnected modules.
+            workflows instead of eleven disconnected modules.
           </p>
         </div>
       </RailSection>
 
       <RailSection id="decisions" eyebrow="04 Decisions" title="The decisions that changed how the business operated">
         <p style={{ margin: 0, fontSize: 15, color: "var(--fg-muted)", lineHeight: 1.6, maxWidth: 640 }}>
-          Four judgments that changed how the business ran — not what we shipped.
+          Each decision is measured by how it changed the way the business ran.
         </p>
         <div style={{ marginTop: 24 }}>
           <PhaseTimeline phases={decisions} />
@@ -243,13 +243,13 @@ export default function FetsprozaFlagshipCaseStudy() {
           interventionLabel=""
           decisionHeadline="Enable business teams to configure products independently"
           challenge="Business configuration depended on engineering for routine changes."
-          intervention="Give business teams governed self-service configuration with validation and guardrails — rejecting minimal forms that failed in production."
+          intervention="Give business teams governed self-service configuration with validation and guardrails. Minimal forms had already failed in production."
           outcome="Routine configuration became a business capability instead of an engineering dependency."
           figure={{
             figure: 1,
             label: "Product configuration",
             imageSrc: "/assets/work/fetsproza/block-module-payment.gif",
-            imageAlt: "Evidence: routine configuration became a business capability — not an engineering queue",
+            imageAlt: "Evidence: routine configuration became a business capability instead of an engineering queue",
             caption: "",
             embedChrome: "evidence",
             chromeSize: "evidence",
@@ -267,13 +267,13 @@ export default function FetsprozaFlagshipCaseStudy() {
           interventionLabel=""
           decisionHeadline="Give operators real-time visibility into transaction health"
           challenge="Stuck and failed transactions required engineering escalation."
-          intervention="Put transaction health and re-query where operators work — rejecting simplified views that hid the density they scan daily."
+          intervention="Put transaction health and re-query where operators work, keeping the density they scan daily instead of hiding it behind simplified views."
           outcome="Transaction investigation moved from engineering queues to frontline operations."
           figure={{
             figure: 2,
             label: "Transaction monitoring",
             imageSrc: "/assets/work/fetsproza/thumb-2.png",
-            imageAlt: "Evidence: transaction investigation moved to frontline operations — without engineering escalation",
+            imageAlt: "Evidence: transaction investigation moved to frontline operations without engineering escalation",
             caption: "",
             embedChrome: "evidence",
             chromeSize: "evidence",
@@ -290,13 +290,13 @@ export default function FetsprozaFlagshipCaseStudy() {
           interventionLabel=""
           decisionHeadline="Make reconciliation part of daily operations"
           challenge="Closing the books required coordinating across teams and tools."
-          intervention="Embed matched and unmatched flows into daily operations — rejecting batch reconciliation at period close."
+          intervention="Embed matched and unmatched flows into daily operations so reconciliation happens continuously, not in a batch at period close."
           outcome="Reconciliation shifted from period-close coordination to a continuous operational capability."
           figure={{
             figure: 3,
             label: "Reconciliation dashboard",
             imageSrc: "/assets/work/fetsproza/hero.png",
-            imageAlt: "Evidence: reconciliation became a continuous capability — not a period-close fire drill",
+            imageAlt: "Evidence: reconciliation became continuous instead of a period-close fire drill",
             caption: "",
             embedChrome: "evidence",
             chromeSize: "evidence",
@@ -313,13 +313,13 @@ export default function FetsprozaFlagshipCaseStudy() {
           interventionLabel=""
           decisionHeadline="Create a scalable operating model for administration"
           challenge="Partner onboarding broke down as the agent network grew."
-          intervention="Standardize roles and guided onboarding for the network — rejecting feature breadth that added training burden."
+          intervention="Standardize roles and guided onboarding across the network, choosing a smaller feature surface to keep training manageable."
           outcome="Partner onboarding scaled through one administration model instead of ad hoc process sprawl."
           figure={{
             figure: 4,
             label: "Team administration",
             imageSrc: "/assets/work/fetsproza/block-module-merchant.png",
-            imageAlt: "Evidence: partner onboarding scaled through one administration model — not process sprawl",
+            imageAlt: "Evidence: partner onboarding scaled through one administration model",
             caption: "",
             embedChrome: "evidence",
             chromeSize: "evidence",
@@ -336,7 +336,7 @@ export default function FetsprozaFlagshipCaseStudy() {
         <p style={{ margin: 0, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }}>
           The four decisions above changed how operators configured, monitored, and managed the platform. The
           walkthrough below brings those decisions together, showing how operational teams could move from understanding
-          transaction health to investigating issues and monitoring business performance—all within a single workspace,
+          transaction health to investigating issues and monitoring business performance in a single workspace,
           without relying on engineering support.
         </p>
         <div style={{ marginTop: 28, borderRadius: 24, overflow: "hidden", border: "1px solid var(--border)" }}>
@@ -345,7 +345,7 @@ export default function FetsprozaFlagshipCaseStudy() {
             label="Operational workflow"
             caption=""
             imageSrc="/assets/work/fetsproza/demo-transaction-visibility.gif"
-            imageAlt="FetsProza operational walkthrough — transaction health, investigation, and business performance in one workspace"
+            imageAlt="FetsProza operational walkthrough: transaction health, investigation, and business performance in one workspace"
             restartGifOnVisible
             imageOnly
             borderless
@@ -366,10 +366,10 @@ export default function FetsprozaFlagshipCaseStudy() {
         </p>
       </RailSection>
 
-      <RailSection id="impact" eyebrow="06 Impact" title="What improved — and what it unlocked">
+      <RailSection id="impact" eyebrow="06 Impact" title="What improved, and what it unlocked">
         <p style={{ margin: 0, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }}>
-          FETS replaced fragmented vendor orchestration with a unified operating platform—cutting $1M+ in annual vendor
-          cost while improving operational reliability and enabling business teams to own day-to-day financial operations.
+          Fets replaced fragmented vendor orchestration with a unified operating platform, cutting $1M+ in annual vendor
+          cost, improving reliability, and putting day-to-day financial operations in business teams&apos; hands.
         </p>
 
         <div style={{ marginTop: 28 }}>
@@ -377,7 +377,7 @@ export default function FetsprozaFlagshipCaseStudy() {
             figure={0}
             label="Verified production outcomes"
             imageSrc="/assets/work/fetsproza/block-outcome.png"
-            imageAlt="Verified production metrics — cost, throughput, and volume at scale"
+            imageAlt="Verified production metrics: cost, throughput, and volume at scale"
             caption=""
             decisionNotes={[]}
             imageOnly
@@ -386,7 +386,7 @@ export default function FetsprozaFlagshipCaseStudy() {
         </div>
 
         <p style={{ marginTop: 28, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, maxWidth: 640 }}>
-          Together, these improvements enabled FETS to evolve its financial operations on a unified enterprise platform
+          Together, these improvements let Fets evolve its financial operations on a unified enterprise platform
           rather than depend on fragmented vendor systems.
         </p>
       </RailSection>
@@ -394,7 +394,7 @@ export default function FetsprozaFlagshipCaseStudy() {
       <RailSection id="reflection" eyebrow="07 Reflection" title="What this changed about how I design at scale">
         <div style={{ maxWidth: 640, paddingBottom: 48 }}>
           <p style={{ fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75, margin: 0 }}>
-            The hardest work wasn&apos;t designing interfaces—it was understanding how the business actually operated
+            The hardest work wasn&apos;t designing interfaces. It was understanding how the business actually operated
             before deciding what to simplify, standardize, or remove.
           </p>
           <p style={{ marginTop: 24, fontSize: 17, color: "var(--fg-body)", lineHeight: 1.75 }}>

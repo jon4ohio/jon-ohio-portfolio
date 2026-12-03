@@ -20,8 +20,8 @@ export const metadata: Metadata = {
   title: "SeamlessHiring 2.0",
   description:
     "A phased redesign of an underperforming recruitment product that evolved " +
-    "into a flagship enterprise module — introducing AI-assisted hiring workflows " +
-    "and laying the foundation for Seamkit.",
+    "into a flagship enterprise module, added AI-assisted hiring workflows, " +
+    "and made the case for Seamkit.",
   alternates: { canonical: "/work/seamless-hiring" },
 };
 
@@ -63,7 +63,7 @@ const outcomeTiers: OutcomeTier[] = [
   {
     category: "STRATEGIC",
     items: [
-      "Generated Seamkit — enterprise design system now serving multiple products",
+      "Seeded the case for Seamkit, the design system now used across the suite",
       "Became PLG reference product across SeamlessHR",
       "Established phased redesign model applied to subsequent enterprise products",
     ],
@@ -140,8 +140,8 @@ export default function SeamlessHiringFlagshipCaseStudy() {
 
       <RailSection id="tensions" eyebrow="02 Core Tensions" title="What was broken">
         <p style={{ margin: 0, fontSize: 15, color: "var(--fg-muted)", lineHeight: 1.6, maxWidth: 640 }}>
-          Three systemic failures that made redesign unavoidable — not isolated interface issues, but structural
-          breakdowns that prevented the system from supporting enterprise hiring at scale.
+          These weren&apos;t isolated interface issues. They were structural breakdowns that stopped the product from
+          supporting enterprise hiring at scale.
         </p>
         <TensionCards
         embedded
@@ -150,13 +150,13 @@ export default function SeamlessHiringFlagshipCaseStudy() {
             number: "01",
             title: "Workflow collapse under scale",
             body:
-              "Recruiters were abandoning core tasks mid-flow and coordinating outside the system — creating invisible work and audit gaps that compounded with every new hire.",
+              "Recruiters abandoned core tasks mid-flow and coordinated outside the system, creating invisible work and audit gaps that grew with every new hire.",
           },
           {
             number: "02",
             title: "Evaluation without structure",
             body:
-              "Interview scoring was informal and undocumented, leaving hiring decisions without a defensible trail — a consistency and legal exposure risk at enterprise scale.",
+              "Interview scoring was informal and undocumented, so hiring decisions had no defensible trail. At enterprise scale that is both a consistency risk and a legal one.",
           },
           {
             number: "03",
@@ -174,20 +174,20 @@ export default function SeamlessHiringFlagshipCaseStudy() {
           figure="B"
           label="The experience before redesign"
           imageSrc="/assets/work/seamless-hiring/block-before-state.png"
-          imageAlt="SeamlessHiring before redesign — broken application flow and navigation"
+          imageAlt="SeamlessHiring before the redesign: broken application flow and navigation"
           caption="Navigation misrouted core tasks, evaluation had no system surface, and permission models blocked enterprise use cases."
           decisionNotes={[
-            "01 — Workflow collapse: 'Requests' button routed to application history, not the application form — the primary recruiter action was buried behind the wrong entry point",
-            "02 — Evaluation without structure: no scoring or assessment surface existed inside the system — evaluation happened in spreadsheets and email threads outside SeamlessHiring entirely",
-            "03 — Permission model: rigid access control could not accommodate multi-entity enterprise clients — every new onboarding required manual CS intervention",
+            "01 Workflow collapse: the 'Requests' button opened application history instead of the application form, burying the primary recruiter action behind the wrong entry point",
+            "02 Evaluation without structure: the system had no scoring or assessment surface, so evaluation happened in spreadsheets and email threads outside SeamlessHiring",
+            "03 Permission model: rigid access control couldn't handle multi-entity enterprise clients, so every new onboarding needed manual CS intervention",
           ]}
         />
         <AnnotatedFigure
           figure="C"
           label="Information Architecture Restructure"
           imageSrc="/assets/work/seamless-hiring/block-ia-restructure.png"
-          imageAlt="Information architecture restructure — legacy PHP platform mapped to a scalable hiring workflow model"
-          caption="Restructured the product around recruiter and applicant journeys before interface work — separating legacy constraints from the target hiring lifecycle."
+          imageAlt="Information architecture restructure: legacy PHP platform mapped to a scalable hiring workflow model"
+          caption="The product was restructured around recruiter and applicant journeys before any interface work, separating legacy constraints from the target hiring lifecycle."
           hideDecisionNotes
         />
         <AnnotatedFigure
@@ -195,7 +195,7 @@ export default function SeamlessHiringFlagshipCaseStudy() {
           label="Phased Redesign Roadmap"
           imageSrc="/assets/work/seamless-hiring/block-redesign-phases.png"
           imageAlt="Five-phase SeamlessHiring redesign roadmap spanning stabilization through AI augmentation"
-          caption="The redesign spanned three years across five phases — with an AI-powered layer added only after workflow trust was restored."
+          caption="Five phases over three years. The AI layer came last, only after workflow trust was restored."
           hideDecisionNotes
         />
         </div>
@@ -208,12 +208,12 @@ export default function SeamlessHiringFlagshipCaseStudy() {
       <div style={{ marginTop: 28, display: "flex", flexDirection: "column", gap: 96 }}>
         <EvidenceModule
           id="phase-I"
-          phase="Phase I — Stabilize"
+          phase="Phase I · Stabilize"
           layout="rail"
           challengeLabel=""
           interventionLabel="Intervention"
           challenge={
-            "Job creation was inconsistent across hiring managers — no shared templates, no structured input model, and errors compounding downstream in the pipeline before a role even reached applicants."
+            "Job creation was inconsistent across hiring managers. With no shared templates or structured input model, errors compounded downstream before a role even reached applicants."
           }
           intervention={
             "Guided job creation templates standardizing inputs and enforcing required fields before a role was published to the applicant-facing system."
@@ -222,12 +222,12 @@ export default function SeamlessHiringFlagshipCaseStudy() {
             figure: 1,
             label: "Workflow Artifact",
             imageSrc: "/assets/work/seamless-hiring/block-pain-points.png",
-            imageAlt: "Phase I — Job creation workflow redesign",
+            imageAlt: "Phase I: job creation workflow redesign",
             caption:
               "Standardized job creation through guided templates that reduced setup friction and improved consistency across hiring teams before a role enters the pipeline.",
             decisionNotes: [
-              "Template-first approach chosen over form validation alone — structure at entry prevents downstream reconciliation work",
-              "Required fields enforced at creation stage, not mid-application — eliminating a class of errors that only surfaced after applicant submission",
+              "Templates first, not form validation alone: structure at entry prevents reconciliation work downstream",
+              "Required fields enforced at creation rather than mid-application, removing a class of errors that only surfaced after applicants submitted",
             ],
           }}
           pairFigures
@@ -235,7 +235,7 @@ export default function SeamlessHiringFlagshipCaseStudy() {
             figure: 1,
             label: "ATS Application Management",
             imageSrc: "/assets/work/seamless-hiring/block-phase-i-cover-slide.png",
-            imageAlt: "Phase I — ATS application management cover slide",
+            imageAlt: "Phase I: ATS application management cover slide",
             caption: "",
             imageOnly: true,
             reviewable: true,
@@ -246,7 +246,7 @@ export default function SeamlessHiringFlagshipCaseStudy() {
 
         <EvidenceModule
           id="phase-II"
-          phase="Phase II — Streamline"
+          phase="Phase II · Streamline"
           layout="rail"
           challengeLabel=""
           interventionLabel="Intervention"
@@ -254,18 +254,18 @@ export default function SeamlessHiringFlagshipCaseStudy() {
             "Applicants were abandoning mid-flow with no recovery path and no visibility into what would be required of them until they were already partially through the application."
           }
           intervention={
-            "Application journey reframed around completion confidence — required documents surfaced at the start, persistent progress state visible throughout."
+            "The application journey was reframed around completion confidence: required documents up front, and progress visible throughout."
           }
           figure={{
             figure: 2,
             label: "Application Flow",
             imageSrc: "/assets/work/seamless-hiring/thumb-2.png",
-            imageAlt: "Phase II — Application flow redesign",
+            imageAlt: "Phase II: application flow redesign",
             caption:
               "Reframed the application journey to eliminate abandonment and support higher-volume candidate processing without recruiter intervention.",
             decisionNotes: [
-              "Progress indicator placed at top of flow, not in sidebar — reduces cognitive load without adding navigation complexity",
-              "Required documents shown at start, not mid-application — directly removing the surprise abandonment pattern visible in FullStory session recordings",
+              "Progress indicator at the top of the flow instead of a sidebar, reducing cognitive load without adding navigation",
+              "Required documents shown at the start, removing the surprise-abandonment pattern visible in FullStory session recordings",
             ],
           }}
         />
@@ -274,7 +274,7 @@ export default function SeamlessHiringFlagshipCaseStudy() {
 
         <EvidenceModule
           id="phase-III"
-          phase="Phase III — Structure"
+          phase="Phase III · Structure"
           layout="rail"
           challengeLabel=""
           interventionLabel="Intervention"
@@ -288,14 +288,14 @@ export default function SeamlessHiringFlagshipCaseStudy() {
             figure: 3,
             label: "Evaluation System",
             imageSrc: "/assets/work/seamless-hiring/block-gallery-1.png",
-            imageAlt: "Phase III — ATS and evaluation redesign",
+            imageAlt: "Phase III: ATS and evaluation redesign",
             embedChrome: "evidence",
             chromeSize: "evidence",
             caption:
               "Introduced structured evaluation workflows that improved decision quality, reduced recruiter context switching, and brought hiring decisions back inside the system.",
             decisionNotes: [
-              "Consolidated fragmented recruiter actions into a single decision surface — direct response to context-switching patterns generating mid-task abandonment in FullStory sessions",
-              "Scoring rubric developed collaboratively with HR SMEs, not imposed from the design side — adoption required co-authorship, not mandate",
+              "Fragmented recruiter actions consolidated into one decision surface, in response to the context switching behind mid-task abandonment in FullStory sessions",
+              "Scoring rubric co-written with HR SMEs rather than imposed by design, because adoption depended on co-authorship",
             ],
           }}
         />
@@ -304,7 +304,7 @@ export default function SeamlessHiringFlagshipCaseStudy() {
 
         <EvidenceModule
           id="phase-IV"
-          phase="Phase IV — Scale"
+          phase="Phase IV · Scale"
           layout="rail"
           challengeLabel=""
           interventionLabel="Intervention"
@@ -318,11 +318,11 @@ export default function SeamlessHiringFlagshipCaseStudy() {
             figure: 4,
             label: "Permission Architecture",
             imageSrc: "/assets/work/seamless-hiring/block-journey.png",
-            imageAlt: "Phase IV — RBAC and permission model redesign",
+            imageAlt: "Phase IV: RBAC and permission model redesign",
             caption:
-              "Permission patterns transformed access control from operational friction into scalable enterprise administration — removing the CS dependency from every new client onboarding.",
+              "Permission patterns turned access control from operational friction into self-serve enterprise administration, removing the CS dependency from every new client onboarding.",
             decisionNotes: [
-              "Role inheritance model chosen over flat permissions — supports multi-entity clients without permission explosion",
+              "Role inheritance over flat permissions, so multi-entity clients don't cause a permission explosion",
               "Self-service admin assignment eliminated a recurring CS ticket category that scaled with every new enterprise onboarding",
             ],
           }}
@@ -332,30 +332,30 @@ export default function SeamlessHiringFlagshipCaseStudy() {
 
         <EvidenceModule
           id="phase-V"
-          phase="Phase V — Augment"
+          phase="Phase V · Augment"
           layout="rail"
           challengeLabel=""
           interventionLabel="Intervention"
           accent
           pullQuote="AI was designed as decision support, not decision authority."
           challenge={
-            "Recruiters were spending disproportionate time on manual CV screening — a high-volume, low-judgment task the redesigned system was now stable enough to augment."
+            "Recruiters spent disproportionate time on manual CV screening, a high-volume, low-judgment task the redesigned system was now stable enough to augment."
           }
           intervention={
-            "AI-assisted recommendations were introduced in the final phase to support recruiter evaluation and shortlisting — augmenting structured recruiter decision-making rather than replacing it."
+            "AI-assisted recommendations arrived in the final phase to support evaluation and shortlisting, augmenting structured recruiter decisions rather than replacing them."
           }
           figure={{
             figure: 5,
-            label: "Pilot Review — AI in RMS",
+            label: "Pilot review: AI in RMS",
             imageSrc: "/assets/work/seamless-hiring/pilot-review-ai.png",
-            imageAlt: "Pilot Review — AI-assisted candidate ranking and explainable evaluation within recruitment workflows",
+            imageAlt: "Pilot review: AI-assisted candidate ranking and explainable evaluation within recruitment workflows",
             caption:
-              "Pilot validation of AI-assisted candidate ranking and explainable evaluation within live recruitment workflows — the Smart Assessment Summary surfaces structured scoring rationale and sentiment signals for recruiter review.",
+              "Pilot of AI-assisted candidate ranking inside live recruitment workflows. The Smart Assessment Summary shows structured scoring rationale and sentiment signals for the recruiter to review.",
             decisionNotes: [
-              "AI introduced in Phase V deliberately — augmenting a workflow only after trust in the core system was re-established. AI on top of a broken process inherits the broken process's failure modes",
+              "AI came in Phase V deliberately, once trust in the core system was re-established. AI layered on a broken process inherits that process's failure modes",
               "Ranking logic calibrated against client hiring criteria rather than generic resume heuristics",
-              "Ranking surfaces signal, shortlisting remains recruiter-owned — boundary set by design, not by default",
-              "AI outputs were surfaced as explainable recommendations rather than opaque scores, preserving recruiter agency while improving decision signal quality — the interface showed reasoning, not just results",
+              "Ranking surfaces signal; shortlisting stays with the recruiter. That boundary was designed, not defaulted",
+              "AI outputs appear as explainable recommendations rather than opaque scores, so recruiters see the reasoning and keep the decision",
             ],
           }}
         />
@@ -373,7 +373,7 @@ export default function SeamlessHiringFlagshipCaseStudy() {
           padding: "0 24px",
         }}
       >
-        Those structural fixes restored workflow trust first — the judgments below explain what we traded off to get there.
+        Those structural fixes restored workflow trust first. The decisions below explain what we traded to get there.
       </p>
 
       <RailSection id="strategic-decisions" eyebrow="04 Strategic Decisions" title="Judgment, trade-offs, and outcomes">
@@ -386,7 +386,7 @@ export default function SeamlessHiringFlagshipCaseStudy() {
             maxWidth: 640,
           }}
         >
-          Five choices that shaped the programme — alternatives considered, costs accepted, and what each unlocked.
+          Five choices that shaped the programme: the alternatives, the costs we accepted, and what each unlocked.
         </p>
         <div style={{ marginTop: 28, maxWidth: 760 }}>
           <DecisionAccordion entries={project.brief.strategicDecisions ?? []} />
@@ -402,7 +402,7 @@ export default function SeamlessHiringFlagshipCaseStudy() {
           &quot;The redesign transformed SeamlessHiring from a functional but frustrating tool into a scalable enterprise product.&quot;
         </p>
         <p style={{ marginTop: 10, fontSize: 12, color: "var(--fg-subtle)", maxWidth: 760 }}>
-          — Femisayo Olofintila, Head of Product Management, SeamlessHR
+          Femisayo Olofintila, Head of Product Management, SeamlessHR
         </p>
       </div>
 
@@ -419,9 +419,9 @@ export default function SeamlessHiringFlagshipCaseStudy() {
 
       <UnlockPanel
         items={[
-          "Established the phased redesign model applied to every subsequent enterprise product — including IBEDC and FetsProza.",
+          "The phased redesign model became my default for enterprise products, including IBEDC and FetsProza.",
           "Seeded the organizational case for Seamkit. SeamlessHiring was the first product migrated to the unified design system, and the proof-of-concept that made cross-team adoption credible.",
-          "Helped reposition design from delivery support into a pricing and retention lever — changing how sales framed the product category.",
+          "Helped reposition design from delivery support to a pricing and retention lever, which changed how sales framed the product category.",
           "Defined how I approach AI integration: as a Phase V decision, not a Phase I feature.",
         ]}
       />
