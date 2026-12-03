@@ -89,4 +89,5 @@
 | 094 | Anchor Phase 1 articles surface and project-understanding narrative | Accepted (amended by ADR-095, ADR-096) | 2026-07-25 | None |
 | 095 | Anchor homepage mechanism spine (No magic) | Accepted | 2026-07-26 | None |
 | 096 | Anchor essay on Medium (off product chrome) | Accepted | 2026-07-26 | None |
+| 097 | Monochrome editorial reskin (token values, Inter, site chrome) | Proposed | 2026-12-03 | None |
 Chronological audit notes: [`LOG.md`](./LOG.md).

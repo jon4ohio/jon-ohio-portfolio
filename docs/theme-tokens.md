@@ -2,23 +2,19 @@
 
 ## Scope
 This project uses a 2-theme token system for visual consistency across:
-- `dark` (default) — slate + violet decision tokens
-- `light` — soft sage/lavender pastels with subtle gradients
+- `dark` (default) — near-black canvas, light ink text, one blue for interaction
+- `light` — white canvas, ink text, the same single blue
 
-The active theme is applied via `data-theme` on the root html element. Legacy `warm` storage values migrate to `light`.
+The active theme is applied via `data-theme` on the root html element. Legacy `warm` storage values migrate to `light`. Press `d` anywhere to switch (`components/ThemeShortcut.tsx`).
 
-## Light theme: Framer-inspired palette
+## Palette: monochrome editorial (ADR-097)
 
-The **light** theme uses a calming sage/lavender/forest palette (reference: [Godspower Ehioze leave case study](https://ehiozegodspowerebiowei.framer.website/leave-case-study)).
-
-- **Sage primitives** (`--jop-color-sage-*`) — canvas (`#f7faf8`), mint surfaces, impact gradients.
-- **Cream primitives** (`--jop-color-cream-*`) — raised card fills.
-- **Lavender primitives** (`--jop-color-lavender-*`) — image chrome and soft accent washes.
-- **Forest primitives** (`--jop-color-forest-*`) — brand accent, emphasis bands, interactive gradients.
-- **Muted text:** `--jop-text-muted` / `--jop-text-subtle` use **`#55695b`** (sage-80) for WCAG AA on canvas and surface-subtle.
-- **Browser UI chrome:** `viewport.themeColor` for light scheme uses `#f7faf8` to match `--jop-color-sage-5` / canvas (`app/layout.tsx`).
-
-`dark` keeps slate + violet decision tokens; it does not use sage/cream/lavender/forest for main surfaces.
+- **Ink primitives** (`--jop-color-ink-{0..100}`) — 0 is white, 100 is near-black. Every surface, text and border role maps here.
+- **Blue primitives** (`--jop-color-blue-{30,60,70,80}`) — the only hue. Reserved for interaction: links, focus, primary fills, progress. All `--jop-accent-*` tokens resolve to it.
+- **Gradients** are flattened to single-stop `linear-gradient(c 0%, c 100%)` so `background` consumers keep working without refactors.
+- **Emphasis** (`--jop-bg-emphasis`) is the primary CTA fill: ink on light, inverted (light fill, ink text) on dark.
+- **Contrast:** lowest text pair is 5.7:1 (dark subtle on surface). Run the contrast check in ADR-097 when changing values.
+- Legacy primitives (sage, cream, lavender, forest, violet, teal, slate) stay defined for rollback but are not referenced by decision tokens.
 
 ## Token Tiers
 Use two tiers only:
@@ -77,4 +73,5 @@ New code should prefer decision tokens first, then aliases only when needed for 
 
 ## See also
 - **[Figma JOP structure](./figma-jop-structure.md)** — auto layout, atomic **Atom / Mol / Org / Section / Page** naming, and Figma variable paths that mirror `--jop-*` tokens.
-- **[ADR-070](./adrs/ADR-070-soft-light-theme-framer-palette.md)** — warm removal and Framer palette adoption.
+- **[ADR-097](./adrs/ADR-097-monochrome-editorial-reskin.md)** — monochrome editorial values (supersedes ADR-070 palette).
+- **[ADR-070](./adrs/ADR-070-soft-light-theme-framer-palette.md)** — warm removal and Framer palette adoption (values superseded).

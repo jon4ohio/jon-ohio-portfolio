@@ -131,7 +131,7 @@ export default function WorkIndex() {
                 letterSpacing: "0.06em",
                 textTransform: "uppercase",
                 color: "var(--accent-orange)",
-                border: "1px solid var(--jop-color-violet-80, #634eca)",
+                border: "1px solid var(--accent)",
                 borderRadius: 999,
                 padding: "2px 8px",
               }}
