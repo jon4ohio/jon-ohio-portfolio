@@ -2,12 +2,13 @@
 
 **Contract:** Handoff  
 **Problem coordinated:** What changed recently? What's next?  
-**Updated:** 2026-07-26
+**Updated:** 2026-12-03
 
 ---
 
 ## Delta
 
+- **Monochrome editorial reskin (ADR-097, proposed):** Decision tokens re-pointed to ink scale + single blue in both themes; gradients flattened; dark primary CTA inverted. Inter self-hosted (`@fontsource-variable/inter`). Added `d` theme shortcut, live WAT footer meta line, `/colophon` (sitemap + a11y suite). Anchor landing untouched. a11y 12/12 passing; the old light-toggle contrast failure is resolved.
 - **Anchor essay → Medium (ADR-096):** Articles removed from Anchor product chrome (Home → Docs → Case study). Homepage “Read the article →” and portfolio Writing point at Medium; `/anchor/articles` routes deleted with permanent redirects. Amends ADR-094.
 - **Medium essay on Writing:** *Every Team Thought They Had the Right Button* (Seamkit origin) linked under Design Systems on `/thinking`, homepage Writing band, and `lib/thinking.ts` search/graph catalog (friend URL for member-only read).
 - **Anchor homepage mechanism spine (ADR-095):** `/anchor` rewritten to Home→Problem→Approach→No magic→Try it→Principles; identity SVG in Problem; real portfolio `.anchor/config.json` + map targets as No-magic evidence; Try It uses *declares* wording (init does not discover paths). ADR-094 amended; Articles unchanged.
@@ -49,7 +50,7 @@
 
 ## Next
 
-- **Light-theme pass on marketing shell:** Confirm handoff-mapped tokens hold contrast on `/`, `/work`, `/about`, `/contact` (ADR-084 risk).
+- **Review ADR-097 preview:** Check every case study in both themes on the Vercel preview; accept ADR-097 on merge.
 - **Swap field note images:** Drop assets in `public/images/notes-ai/` (workflow, Nia, Smart Ranking, Anchor repo) — placeholders ship until then.
 - **Publish leadership essay:** When live, add URL/platform/date to homepage Writing (`app/page.tsx`) as a linked row.
 - **Replace placeholder case-study assets:** SeamlessAI, ClearPrice, ABMS, Workforce Ecosystem, BluAlliance still use `_placeholders/` — add real art or keep hidden from listings.
@@ -60,10 +61,9 @@
 
 ## Branch / PR
 
-- **Branch:** `main` — PR **#222** merged (ADR-095 mechanism spine + ADR-096 essay → Medium / portfolio Writing)
+- **Branch:** `reskin/monochrome-editorial` — draft PR (ADR-097)
 - **Production:** https://johnohio.vercel.app
-- **Observation start:** 2026-07-03
-- **ADR impact:** ADR-095, ADR-096 (amends ADR-094)
+- **ADR impact:** ADR-097 (supersedes ADR-070 values; amends ADR-084)
 
 ## Session coordination
 

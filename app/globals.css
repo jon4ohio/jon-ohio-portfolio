@@ -48,12 +48,9 @@
   --jop-color-lavender-70: #9aa3c4;
 
   /* Evidence shader chrome — fixed lavender (same in light + dark) */
-  --jop-asset-chrome-lavender-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-lavender-30) 0%,
-    var(--jop-color-lavender-50) 100%
-  );
-  --jop-asset-chrome-lavender-inner-bg: var(--jop-color-lavender-10);
+  /* ADR-097: neutral evidence frame (token name kept for stability) */
+  --jop-asset-chrome-lavender-gradient: linear-gradient(135deg, #ececec 0%, #dedede 100%);
+  --jop-asset-chrome-lavender-inner-bg: #f7f7f7;
 
   --jop-color-forest-70: #55695b;
   --jop-color-forest-80: #415046;
@@ -65,224 +62,137 @@
   --jop-color-slate-20: #2a3039;
   --jop-color-slate-30: #323a44;
   --jop-color-slate-40: #3c4550;
+
+  /* Monochrome editorial primitives (ADR-097) — ink scale (0 = white, 100 = near-black) + single blue */
+  --jop-color-ink-0: #ffffff;
+  --jop-color-ink-2: #fafafa;
+  --jop-color-ink-3: #f6f6f6;
+  --jop-color-ink-4: #f2f2f2;
+  --jop-color-ink-6: #ededed;
+  --jop-color-ink-8: #e8e8e8;
+  --jop-color-ink-10: #e3e3e3;
+  --jop-color-ink-15: #d6d6d6;
+  --jop-color-ink-35: #a6a6a6;
+  --jop-color-ink-44: #8f8f8f;
+  --jop-color-ink-65: #575757;
+  --jop-color-ink-80: #333333;
+  --jop-color-ink-86: #262626;
+  --jop-color-ink-88: #1f1f1f;
+  --jop-color-ink-90: #1c1c1c;
+  --jop-color-ink-95: #141414;
+  --jop-color-ink-98: #0f0f0f;
+  --jop-color-ink-100: #0a0a0a;
+  --jop-color-blue-30: #7eb0ff;
+  --jop-color-blue-60: #0b57d0;
+  --jop-color-blue-70: #0947ab;
+  --jop-color-blue-80: #073a8c;
 }
 
 :root[data-theme="light"] {
   color-scheme: light;
-
-  /* Decision tokens — soft sage/lavender light palette */
-  --jop-bg-canvas: var(--jop-color-sage-5);
-  --jop-bg-surface: var(--jop-color-cream-20);
-  --jop-bg-surface-subtle: var(--jop-color-sage-40);
-
-  --jop-text-primary: #1a1a1a;
-  --jop-text-strong: #1a1a1a;
-  --jop-text-body: #2a2f2c;
-  /* #55695b (sage-80): AA on canvas (#f7faf8) and surface-subtle (#e8f0ee) */
-  --jop-text-muted: var(--jop-color-sage-80);
-  --jop-text-subtle: var(--jop-color-sage-80);
-  --jop-text-body-muted: rgba(26, 26, 26, 0.78);
-
-  --jop-text-on-brand: rgba(247, 250, 248, 0.96);
-  --jop-text-on-brand-strong: rgba(247, 250, 248, 0.85);
-  --jop-text-on-brand-muted: rgba(247, 250, 248, 0.65);
-  --jop-text-on-brand-soft: rgba(247, 250, 248, 0.45);
-  --jop-text-on-emphasis: rgba(247, 250, 248, 0.96);
-  --jop-text-on-emphasis-strong: rgba(247, 250, 248, 0.85);
-  --jop-text-on-emphasis-muted: rgba(247, 250, 248, 0.65);
-  --jop-text-on-emphasis-soft: rgba(247, 250, 248, 0.5);
-
-  --jop-border-default: #d4ddd8;
-  --jop-border-subtle: #e8ebe9;
-  --jop-border-on-brand-subtle: rgba(247, 250, 248, 0.32);
-  --jop-border-on-brand-faint: rgba(247, 250, 248, 0.12);
-  --jop-border-on-emphasis-subtle: rgba(247, 250, 248, 0.32);
-  --jop-border-on-emphasis-faint: rgba(247, 250, 248, 0.12);
-
-  --jop-accent-brand: var(--jop-color-forest-80);
-  --jop-accent-orange: var(--jop-color-forest-70);
-  --jop-accent-blue: var(--jop-color-lavender-70);
-  --jop-accent-green: var(--jop-color-sage-80);
-
-  --jop-bg-emphasis: linear-gradient(
-    135deg,
-    var(--jop-color-forest-80) 0%,
-    var(--jop-color-forest-90) 100%
-  );
-
-  --jop-fill-brand-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-forest-80) 0%,
-    var(--jop-color-forest-90) 100%
-  );
-  --jop-fill-brand-gradient-subtle: linear-gradient(
-    135deg,
-    var(--jop-color-cream-20) 0%,
-    var(--jop-color-sage-40) 100%
-  );
-  --jop-fill-accent-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-lavender-30) 0%,
-    var(--jop-color-lavender-50) 100%
-  );
-  --jop-fill-neutral-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-sage-5) 0%,
-    var(--jop-color-sage-30) 100%
-  );
-  --jop-fill-impact-gradient: linear-gradient(
-    177deg,
-    var(--jop-color-sage-20) 0%,
-    var(--jop-color-sage-30) 100%
-  );
-  --jop-text-brand-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-forest-70) 0%,
-    var(--jop-color-forest-90) 100%
-  );
-  --jop-text-accent-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-lavender-50) 0%,
-    var(--jop-color-lavender-70) 100%
-  );
-  --jop-border-brand-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-sage-60) 0%,
-    var(--jop-color-lavender-50) 100%
-  );
-  --jop-border-subtle-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-sage-20) 0%,
-    var(--jop-color-sage-40) 100%
-  );
+  /* Monochrome editorial (ADR-097): white canvas, ink text, one blue for interaction */
+  --jop-bg-canvas: var(--jop-color-ink-0);
+  --jop-bg-surface: var(--jop-color-ink-3);
+  --jop-bg-surface-subtle: var(--jop-color-ink-6);
+  --jop-text-primary: var(--jop-color-ink-98);
+  --jop-text-strong: var(--jop-color-ink-98);
+  --jop-text-body: var(--jop-color-ink-90);
+  --jop-text-muted: var(--jop-color-ink-65);
+  --jop-text-subtle: var(--jop-color-ink-65);
+  --jop-text-body-muted: rgba(10, 10, 10, 0.78);
+  --jop-text-on-brand: #ffffff;
+  --jop-text-on-brand-strong: rgba(255, 255, 255, 0.9);
+  --jop-text-on-brand-muted: rgba(255, 255, 255, 0.78);
+  --jop-text-on-brand-soft: rgba(255, 255, 255, 0.6);
+  --jop-text-on-emphasis: #ffffff;
+  --jop-text-on-emphasis-strong: rgba(255, 255, 255, 0.9);
+  --jop-text-on-emphasis-muted: rgba(255, 255, 255, 0.78);
+  --jop-text-on-emphasis-soft: rgba(255, 255, 255, 0.6);
+  --jop-border-default: var(--jop-color-ink-15);
+  --jop-border-subtle: var(--jop-color-ink-8);
+  --jop-border-on-brand-subtle: rgba(255, 255, 255, 0.36);
+  --jop-border-on-brand-faint: rgba(255, 255, 255, 0.16);
+  --jop-border-on-emphasis-subtle: rgba(255, 255, 255, 0.36);
+  --jop-border-on-emphasis-faint: rgba(255, 255, 255, 0.16);
+  --jop-accent-brand: var(--jop-color-blue-60);
+  --jop-accent-orange: var(--jop-color-blue-60);
+  --jop-accent-blue: var(--jop-color-blue-60);
+  --jop-accent-green: var(--jop-color-blue-60);
+  --jop-bg-emphasis: var(--jop-color-ink-98);
+  --jop-fill-brand-gradient: linear-gradient(var(--jop-color-blue-60) 0%, var(--jop-color-blue-60) 100%);
+  --jop-fill-brand-gradient-subtle: linear-gradient(var(--jop-color-ink-3) 0%, var(--jop-color-ink-3) 100%);
+  --jop-fill-accent-gradient: linear-gradient(var(--jop-color-ink-6) 0%, var(--jop-color-ink-6) 100%);
+  --jop-fill-neutral-gradient: linear-gradient(var(--jop-color-ink-0) 0%, var(--jop-color-ink-0) 100%);
+  --jop-fill-impact-gradient: linear-gradient(var(--jop-color-ink-3) 0%, var(--jop-color-ink-3) 100%);
+  --jop-text-brand-gradient: linear-gradient(var(--jop-color-ink-98) 0%, var(--jop-color-ink-98) 100%);
+  --jop-text-accent-gradient: linear-gradient(var(--jop-color-blue-60) 0%, var(--jop-color-blue-60) 100%);
+  --jop-border-brand-gradient: linear-gradient(var(--jop-color-ink-15) 0%, var(--jop-color-ink-15) 100%);
+  --jop-border-subtle-gradient: linear-gradient(var(--jop-color-ink-8) 0%, var(--jop-color-ink-8) 100%);
   --jop-interactive-gradient: var(--jop-fill-brand-gradient);
-  --jop-interactive-gradient-hover: linear-gradient(
-    135deg,
-    color-mix(in oklab, var(--jop-color-forest-80) 88%, #ffffff 12%) 0%,
-    color-mix(in oklab, var(--jop-color-forest-90) 92%, #1a1a1a 8%) 100%
-  );
-  --jop-interactive-gradient-pressed: linear-gradient(
-    135deg,
-    color-mix(in oklab, var(--jop-color-forest-80) 78%, #1a1a1a 22%) 0%,
-    color-mix(in oklab, var(--jop-color-forest-90) 85%, #1a1a1a 15%) 100%
-  );
-
-  --jop-overlay-hero-strong: rgba(247, 247, 252, 0.92);
-  --jop-overlay-hero-soft: rgba(237, 244, 239, 0.55);
-  --jop-backdrop-nav: rgba(247, 250, 248, 0.9);
-  --jop-backdrop-panel: rgba(247, 250, 248, 0.97);
+  --jop-interactive-gradient-hover: linear-gradient(var(--jop-color-blue-70) 0%, var(--jop-color-blue-70) 100%);
+  --jop-interactive-gradient-pressed: linear-gradient(var(--jop-color-blue-80) 0%, var(--jop-color-blue-80) 100%);
+  --jop-overlay-hero-strong: rgba(255, 255, 255, 0.94);
+  --jop-overlay-hero-soft: rgba(255, 255, 255, 0.6);
+  --jop-backdrop-nav: rgba(255, 255, 255, 0.88);
+  --jop-backdrop-panel: rgba(255, 255, 255, 0.97);
   --jop-bg-asset-chrome: var(--jop-fill-accent-gradient);
-
-  --jop-figjam-embed-bg: var(--jop-color-lavender-10);
-  --jop-figjam-embed-border: color-mix(in oklab, var(--jop-color-lavender-30) 45%, var(--jop-border-subtle));
-  --jop-asset-chrome-inner-bg: var(--jop-color-lavender-10);
+  --jop-figjam-embed-bg: var(--jop-color-ink-3);
+  --jop-figjam-embed-border: var(--jop-border-subtle);
+  --jop-asset-chrome-inner-bg: var(--jop-color-ink-3);
 }
 
 :root,
 :root[data-theme="dark"] {
   color-scheme: dark;
-
-  --jop-bg-canvas: var(--jop-color-slate-5);
-  --jop-bg-surface: var(--jop-color-slate-10);
-  --jop-bg-surface-subtle: var(--jop-color-slate-20);
-
-  --jop-text-primary: #f0f3f5;
-  --jop-text-strong: #f8fafc;
-  --jop-text-body: #e6ebf0;
-  --jop-text-muted: #b7c0ca;
-  --jop-text-subtle: #97a1ad;
-  --jop-text-body-muted: rgba(230, 235, 240, 0.8);
-
-  --jop-text-on-brand: #f8fafc;
-  --jop-text-on-brand-strong: rgba(248, 250, 252, 0.9);
-  --jop-text-on-brand-muted: rgba(248, 250, 252, 0.72);
-  --jop-text-on-brand-soft: rgba(248, 250, 252, 0.5);
-  --jop-text-on-emphasis: #f8fafc;
-  --jop-text-on-emphasis-strong: rgba(248, 250, 252, 0.9);
-  --jop-text-on-emphasis-muted: rgba(248, 250, 252, 0.72);
-  --jop-text-on-emphasis-soft: rgba(248, 250, 252, 0.5);
-
-  /* Borders: ensure lines remain visible over surfaces */
-  --jop-border-default: var(--jop-color-slate-40);
-  --jop-border-subtle: var(--jop-color-slate-30);
-  --jop-border-on-brand-subtle: rgba(248, 250, 252, 0.36);
-  --jop-border-on-brand-faint: rgba(248, 250, 252, 0.16);
-  --jop-border-on-emphasis-subtle: rgba(248, 250, 252, 0.36);
-  --jop-border-on-emphasis-faint: rgba(248, 250, 252, 0.16);
-
-  --jop-accent-brand: var(--jop-color-violet-70);
-  --jop-accent-orange: var(--jop-color-violet-60);
-  --jop-accent-blue: var(--jop-color-teal-60);
-  --jop-accent-green: var(--jop-color-teal-70);
-
-  --jop-bg-emphasis: var(--jop-color-slate-30);
-
-  --jop-fill-brand-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-violet-70) 0%,
-    var(--jop-color-violet-90) 100%
-  );
-  --jop-fill-brand-gradient-subtle: linear-gradient(
-    135deg,
-    var(--jop-color-violet-100) 0%,
-    var(--jop-color-violet-110) 100%
-  );
-  --jop-fill-accent-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-teal-70) 0%,
-    var(--jop-color-violet-70) 100%
-  );
-  --jop-fill-neutral-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-slate-10) 0%,
-    var(--jop-color-slate-20) 100%
-  );
-  --jop-fill-impact-gradient: linear-gradient(
-    177deg,
-    var(--jop-color-slate-10) 0%,
-    var(--jop-color-slate-20) 100%
-  );
-  --jop-text-brand-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-violet-50) 0%,
-    var(--jop-color-violet-70) 100%
-  );
-  --jop-text-accent-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-teal-50) 0%,
-    var(--jop-color-violet-60) 100%
-  );
-  --jop-border-brand-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-violet-80) 0%,
-    var(--jop-color-violet-100) 100%
-  );
-  --jop-border-subtle-gradient: linear-gradient(
-    135deg,
-    var(--jop-color-slate-20) 0%,
-    var(--jop-color-slate-30) 100%
-  );
+  /* Monochrome editorial (ADR-097): near-black canvas, light ink, one blue for interaction */
+  --jop-bg-canvas: var(--jop-color-ink-100);
+  --jop-bg-surface: var(--jop-color-ink-95);
+  --jop-bg-surface-subtle: var(--jop-color-ink-88);
+  --jop-text-primary: var(--jop-color-ink-4);
+  --jop-text-strong: var(--jop-color-ink-2);
+  --jop-text-body: var(--jop-color-ink-10);
+  --jop-text-muted: var(--jop-color-ink-35);
+  --jop-text-subtle: var(--jop-color-ink-44);
+  --jop-text-body-muted: rgba(229, 229, 229, 0.8);
+  --jop-text-on-brand: #ffffff;
+  --jop-text-on-brand-strong: rgba(255, 255, 255, 0.9);
+  --jop-text-on-brand-muted: rgba(255, 255, 255, 0.78);
+  --jop-text-on-brand-soft: rgba(255, 255, 255, 0.6);
+  --jop-text-on-emphasis: var(--jop-color-ink-100);
+  --jop-text-on-emphasis-strong: rgba(10, 10, 10, 0.9);
+  --jop-text-on-emphasis-muted: rgba(10, 10, 10, 0.74);
+  --jop-text-on-emphasis-soft: rgba(10, 10, 10, 0.55);
+  --jop-border-default: var(--jop-color-ink-80);
+  --jop-border-subtle: var(--jop-color-ink-86);
+  --jop-border-on-brand-subtle: rgba(255, 255, 255, 0.36);
+  --jop-border-on-brand-faint: rgba(255, 255, 255, 0.16);
+  --jop-border-on-emphasis-subtle: rgba(10, 10, 10, 0.3);
+  --jop-border-on-emphasis-faint: rgba(10, 10, 10, 0.14);
+  --jop-accent-brand: var(--jop-color-blue-30);
+  --jop-accent-orange: var(--jop-color-blue-30);
+  --jop-accent-blue: var(--jop-color-blue-30);
+  --jop-accent-green: var(--jop-color-blue-30);
+  --jop-bg-emphasis: var(--jop-color-ink-4); /* inverted primary CTA */
+  --jop-fill-brand-gradient: linear-gradient(var(--jop-color-blue-60) 0%, var(--jop-color-blue-60) 100%);
+  --jop-fill-brand-gradient-subtle: linear-gradient(var(--jop-color-ink-95) 0%, var(--jop-color-ink-95) 100%);
+  --jop-fill-accent-gradient: linear-gradient(var(--jop-color-ink-88) 0%, var(--jop-color-ink-88) 100%);
+  --jop-fill-neutral-gradient: linear-gradient(var(--jop-color-ink-100) 0%, var(--jop-color-ink-100) 100%);
+  --jop-fill-impact-gradient: linear-gradient(var(--jop-color-ink-95) 0%, var(--jop-color-ink-95) 100%);
+  --jop-text-brand-gradient: linear-gradient(var(--jop-color-ink-2) 0%, var(--jop-color-ink-2) 100%);
+  --jop-text-accent-gradient: linear-gradient(var(--jop-color-blue-30) 0%, var(--jop-color-blue-30) 100%);
+  --jop-border-brand-gradient: linear-gradient(var(--jop-color-ink-80) 0%, var(--jop-color-ink-80) 100%);
+  --jop-border-subtle-gradient: linear-gradient(var(--jop-color-ink-86) 0%, var(--jop-color-ink-86) 100%);
   --jop-interactive-gradient: var(--jop-fill-brand-gradient);
-  --jop-interactive-gradient-hover: linear-gradient(
-    135deg,
-    var(--jop-color-violet-80) 0%,
-    var(--jop-color-violet-100) 100%
-  );
-  --jop-interactive-gradient-pressed: linear-gradient(
-    135deg,
-    var(--jop-color-violet-90) 0%,
-    var(--jop-color-violet-110) 100%
-  );
-
-  --jop-overlay-hero-strong: rgba(30, 34, 40, 0.94);
-  --jop-overlay-hero-soft: rgba(35, 40, 48, 0.58);
-  --jop-backdrop-nav: rgba(30, 34, 40, 0.9);
-  --jop-backdrop-panel: rgba(30, 34, 40, 0.96);
-  --jop-bg-asset-chrome: rgba(35, 40, 48, 0.78);
-
-  --jop-figjam-embed-bg: color-mix(in oklab, var(--jop-color-violet-100) 35%, var(--jop-color-slate-10));
-  --jop-figjam-embed-border: color-mix(in oklab, var(--jop-color-violet-80) 30%, var(--jop-border-subtle));
-  --jop-asset-chrome-inner-bg: color-mix(in oklab, var(--jop-color-violet-100) 18%, var(--jop-color-slate-10));
+  --jop-interactive-gradient-hover: linear-gradient(var(--jop-color-blue-70) 0%, var(--jop-color-blue-70) 100%);
+  --jop-interactive-gradient-pressed: linear-gradient(var(--jop-color-blue-80) 0%, var(--jop-color-blue-80) 100%);
+  --jop-overlay-hero-strong: rgba(10, 10, 10, 0.94);
+  --jop-overlay-hero-soft: rgba(10, 10, 10, 0.6);
+  --jop-backdrop-nav: rgba(10, 10, 10, 0.86);
+  --jop-backdrop-panel: rgba(10, 10, 10, 0.97);
+  --jop-bg-asset-chrome: var(--jop-color-ink-95);
+  --jop-figjam-embed-bg: var(--jop-color-ink-95);
+  --jop-figjam-embed-border: var(--jop-border-subtle);
+  --jop-asset-chrome-inner-bg: var(--jop-color-ink-95);
 }
 
 /* Compatibility aliases for existing components */
@@ -321,7 +231,7 @@
   --surface-hover: var(--jop-bg-surface-subtle);
   /** Theme switcher active segment. */
   --theme-toggle-active-bg: var(--surface-hover);
-  --theme-toggle-active-fg: var(--fg-on-emphasis);
+  --theme-toggle-active-fg: var(--fg);
   --theme-toggle-active-shadow: inset 0 0 0 1px var(--border);
   --surface-emphasis: var(--jop-bg-emphasis);
 
@@ -339,7 +249,7 @@
 /* Light theme: calm sage hover wash with no white-backed toggle chrome */
 :root[data-theme="light"] {
   --surface-hover: color-mix(in oklab, var(--jop-bg-canvas) 84%, var(--jop-bg-surface-subtle) 16%);
-  --theme-toggle-active-bg: var(--jop-color-sage-40);
+  --theme-toggle-active-bg: var(--jop-color-ink-6);
   --theme-toggle-active-fg: var(--jop-text-primary);
   --theme-toggle-active-shadow: inset 0 0 0 1px var(--border);
 }
@@ -1383,3 +1293,25 @@ button:focus-visible {
     animation: none;
   }
 }
+
+/* ADR-097: keyboard hint chip + footer meta */
+.kbd {
+  display: inline-block;
+  min-width: 18px;
+  padding: 0 5px;
+  margin: 0 2px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font: inherit;
+  font-size: 11px;
+  line-height: 16px;
+  text-align: center;
+  color: var(--fg-muted);
+}
+@media (hover: none) {
+  .footer-meta-shortcut { display: none; }
+}
+@media (max-width: 640px) {
+  .colophon-row { grid-template-columns: 1fr !important; gap: 4px !important; }
+}
+.colophon-row code { white-space: nowrap; font-size: 0.92em; }

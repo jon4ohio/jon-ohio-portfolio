@@ -1,5 +1,6 @@
 import { Link } from "@/components/ui/Link";
 import { getContactMailtoHref } from "@/lib/contact";
+import FooterMeta from "@/components/FooterMeta";
 
 const footerNav = [
   { label: "Case Studies", href: "/work" },
@@ -51,6 +52,7 @@ export default function Footer() {
           </a>
         </div>
       </div>
+      <FooterMeta />
     </footer>
   );
 }

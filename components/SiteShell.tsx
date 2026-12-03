@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation'
 import CommandPalette from './CommandPalette'
 import Footer from './Footer'
 import Nav from './Nav'
+import ThemeShortcut from './ThemeShortcut'
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const path = usePathname()
@@ -14,6 +15,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       <main id="main">{children}</main>
       {!isLanding && <Footer />}
       {!isLanding && <CommandPalette />}
+      <ThemeShortcut />
     </>
   )
 }
